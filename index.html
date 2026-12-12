@@ -83,6 +83,12 @@ main{max-width:1200px;margin:0 auto;padding:0 16px;width:100%;flex:1 1 auto;min-
 .shelf-nav.fwd{left:8px}
 .shelf-nav.back{right:8px}
 .shelf-nav[disabled]{opacity:.3;cursor:default}}
+#powerbtn{position:fixed;top:8px;left:8px;z-index:1300;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:#c0392b;color:#fff;display:none;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 3px 12px rgba(0,0,0,.45)}
+#powerbtn:active{background:#a93226}
+#powerbtn svg{display:block}
+body.off::before{content:"";position:fixed;inset:0;background:#060806;z-index:1200}
+@media(max-width:640px){#powerbtn{display:flex}}
+body:has(.tv-wrap.theater) #powerbtn{display:none}
 .card{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start;scroll-snap-align:start;flex:0 0 min(62%,340px);height:100%;min-height:0;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-2px);border-color:var(--acc)}
 .card.playing{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
@@ -106,6 +112,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
 </style>
 </head>
 <body>
+<button id="powerbtn" aria-label="إطفاء" title="إطفاء"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 3.5v8.5"/><path d="M7.1 6.4a7.5 7.5 0 1 0 9.8 0"/></svg></button>
 <div class="pinned-top">
 <header>
   <div class="hwrap">
@@ -504,6 +511,25 @@ navBack.onclick = () => grid.scrollBy({ left: navStep(), behavior: "smooth" });
 grid.addEventListener("scroll", updateNav, { passive: true });
 window.addEventListener("resize", updateNav);
 
+let poweredOff = false;
+const powerBtn = document.getElementById("powerbtn");
+function powerOff(){
+  poweredOff = true;
+  powerBtn.setAttribute("aria-label","تشغيل"); powerBtn.title = "تشغيل";
+  document.body.classList.add("off");
+  clearPlayerStatus();
+  try { video.pause(); } catch(e){}
+  if (hls) { try { hls.destroy(); } catch(e){} hls = null; }
+  if (ytMode) { ytFrame.src = ""; ytFrame.hidden = true; ytMode = false; document.querySelector(".player-wrap").classList.remove("yt-mode"); }
+  video.removeAttribute("src"); try { video.load(); } catch(e){}
+}
+function powerOn(){
+  poweredOff = false;
+  powerBtn.setAttribute("aria-label","إطفاء"); powerBtn.title = "إطفاء";
+  document.body.classList.remove("off");
+  if (current) play(current);
+}
+powerBtn.onclick = () => poweredOff ? powerOn() : powerOff();
 renderMainTabs(); renderCats(); renderGrid(); updateMuteBtn();
 const first = CHANNELS.find(c => c.id === last) || CHANNELS.find(c => c.name === "Al Jazeera") || CHANNELS[0];
 if (first) play(first);
