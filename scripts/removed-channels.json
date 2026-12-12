@@ -4290,5 +4290,194 @@
     "detail": "BROKEN: ad-beacon/seg 307"
    }
   ]
+ },
+ {
+  "previous_index": 299,
+  "entry": {
+   "id": "24HourFreeMovies.us",
+   "name": "24 Hour Free Movies",
+   "country": "US",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/24HourFreeMovies.us.webp",
+   "urls": [
+    "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US service; US feeds are not live for the user in Egypt",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US service; US feeds are not live for the user in Egypt"
+   }
+  ]
+ },
+ {
+  "previous_index": 302,
+  "entry": {
+   "id": "CBSSportsGolazoNetwork.us",
+   "name": "CBS Sports Golazo Network",
+   "country": "US",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/CBSSportsGolazoNetwork.us.webp",
+   "urls": [
+    "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US sports service; the user saw the no-broadcast state on his phone",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US sports service; the user saw the no-broadcast state on his phone"
+   }
+  ]
+ },
+ {
+  "previous_index": 305,
+  "entry": {
+   "id": "MMATVCom.us",
+   "name": "MMA-TV.com",
+   "country": "US",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/MMATVCom.us.webp",
+   "urls": [
+    "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US service; US feeds are not live for the user in Egypt",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US service; US feeds are not live for the user in Egypt"
+   }
+  ]
+ },
+ {
+  "previous_index": 307,
+  "entry": {
+   "id": "SwerveCombat.us",
+   "name": "Swerve Combat",
+   "country": "US",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/SwerveCombat.us.webp",
+   "urls": [
+    "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US service; US feeds are not live for the user in Egypt",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US service; US feeds are not live for the user in Egypt"
+   }
+  ]
+ },
+ {
+  "previous_index": 311,
+  "entry": {
+   "id": "Dateline247.us",
+   "name": "Dateline 24/7",
+   "country": "US",
+   "cats": [
+    "documentary"
+   ],
+   "logo": "assets/channel-logos/Dateline247.us.webp",
+   "urls": [
+    "https://d1si3n1st4nkgb.cloudfront.net/10502/88896029/hls/master.m3u8?ads.xumo_channelId=88896029"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US service; US feeds are not live for the user in Egypt",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US service; US feeds are not live for the user in Egypt"
+   }
+  ]
+ },
+ {
+  "previous_index": 313,
+  "entry": {
+   "id": "TastemadeTravel.us",
+   "name": "Tastemade Travel",
+   "country": "US",
+   "cats": [
+    "cooking"
+   ],
+   "logo": "assets/channel-logos/TastemadeTravel.us.webp",
+   "urls": [
+    "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "US service; US feeds are not live for the user in Egypt",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "US service; US feeds are not live for the user in Egypt"
+   }
+  ]
+ },
+ {
+  "previous_index": 315,
+  "entry": {
+   "id": "LegoChannel.dk",
+   "name": "Lego Channel",
+   "country": "DK",
+   "cats": [
+    "kids"
+   ],
+   "logo": "assets/channel-logos/LegoChannel.dk.webp",
+   "urls": [
+    "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "did not play on the live site (no picture)",
+  "archived_at": "2026-12-12T20:50:38.438869+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:50:38.438869+00:00",
+    "result": "removed",
+    "detail": "did not play on the live site (no picture)"
+   }
+  ]
  }
 ]
