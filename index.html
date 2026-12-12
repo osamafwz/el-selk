@@ -85,6 +85,10 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .empty{padding:40px 10px;text-align:center;color:var(--muted)}
 footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-size:.82rem;line-height:1.9;background:var(--line);border-radius:14px;margin-top:10px}
 @media(max-width:640px){.logo h1{font-size:1.2rem}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}.card .thumb{height:70px}}
+
+.nowbar .live{display:none}
+.nowbar .meta,#nowmeta{display:none}
+.nowbar button{width:34px;height:34px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;line-height:1;border:0}
 </style>
 </head>
 <body>
@@ -111,16 +115,16 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
         <button class="play-overlay" id="bigplay" hidden><span>▶</span></button>
       </div>
     </div>
-    <button class="theater-exit" id="theaterexit">✕ تصغير الشاشة</button>
+    <button class="theater-exit" id="theaterexit" aria-label="تصغير" title="تصغير">✕</button>
   </div>
   <div class="nowbar">
     <span class="live"><i></i> مباشر</span>
     <h2 id="nowname">—</h2>
     <span class="meta" id="nowmeta"></span>
     <span class="sp"></span>
-    <button id="mutebtn">🔊 الصوت شغال</button>
-    <button id="fsbtn">⛶ ملء الشاشة</button>
-    <button id="favbtn">☆ أضف للمفضلة</button>
+    <button id="mutebtn" aria-label="الصوت" title="الصوت">🔊</button>
+    <button id="fsbtn" aria-label="ملء الشاشة" title="ملء الشاشة">⛶</button>
+    <button id="favbtn" aria-label="المفضلة" title="المفضلة">☆</button>
   </div>
   </div>
 </div>
@@ -198,7 +202,7 @@ const DEBUG = new URLSearchParams(location.search).has("debug");
 video.muted = false;
 function updateMuteBtn(){
   const b = document.getElementById("mutebtn");
-  b.textContent = video.muted ? "🔇 الصوت مكتوم — دوس للتشغيل" : "🔊 الصوت شغال";
+  b.textContent = video.muted ? "🔇" : "🔊";
 }
 document.getElementById("mutebtn").onclick = () => {
   video.muted = !video.muted;
@@ -277,9 +281,9 @@ function renderGrid(){
 
 function updateFavBtn(){
   const b = document.getElementById("favbtn");
-  if (!current) { b.textContent = "☆ أضف للمفضلة"; b.classList.remove("on"); return; }
+  if (!current) { b.textContent = "☆"; b.classList.remove("on"); return; }
   const f = isFav(current.id);
-  b.textContent = f ? "★ في المفضلة" : "☆ أضف للمفضلة";
+  b.textContent = f ? "★" : "☆";
   b.classList.toggle("on", f);
 }
 
@@ -380,8 +384,8 @@ document.getElementById("fsbtn").onclick = () => {
   const w = document.getElementById("tvwrap");
   const fsbtn = document.getElementById("fsbtn");
   if (document.fullscreenElement) { document.exitFullscreen(); return; }
-  if (w.classList.contains("theater")) { w.classList.remove("theater"); fsbtn.textContent = "⛶ ملء الشاشة"; return; }
-  const enterTheater = () => { w.classList.add("theater"); fsbtn.textContent = "⛶ تصغير الشاشة"; };
+  if (w.classList.contains("theater")) { w.classList.remove("theater"); fsbtn.textContent = "⛶"; return; }
+  const enterTheater = () => { w.classList.add("theater"); fsbtn.textContent = "⛶"; };
   try {
     const p = w.requestFullscreen();
     if (p && p.catch) p.catch(() => enterTheater());
@@ -389,16 +393,16 @@ document.getElementById("fsbtn").onclick = () => {
 };
 document.getElementById("theaterexit").onclick = () => {
   document.getElementById("tvwrap").classList.remove("theater");
-  document.getElementById("fsbtn").textContent = "⛶ ملء الشاشة";
+  document.getElementById("fsbtn").textContent = "⛶";
 };
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     const w = document.getElementById("tvwrap");
-    if (w.classList.contains("theater")) { w.classList.remove("theater"); document.getElementById("fsbtn").textContent = "⛶ ملء الشاشة"; }
+    if (w.classList.contains("theater")) { w.classList.remove("theater"); document.getElementById("fsbtn").textContent = "⛶"; }
   }
 });
 document.addEventListener("fullscreenchange", () => {
-  document.getElementById("fsbtn").textContent = document.fullscreenElement ? "⛶ تصغير الشاشة" : "⛶ ملء الشاشة";
+  document.getElementById("fsbtn").textContent = "⛶";
 });
 document.getElementById("favbtn").onclick = () => {
   if (!current) return;
