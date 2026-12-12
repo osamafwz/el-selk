@@ -172,11 +172,11 @@ function showNoStream(c){
     scr.appendChild(el);
   }
   el.innerHTML = '<b style="font-size:1.15rem">' + c.name + '</b><span style="color:#b9c0a6;font-size:.9rem;line-height:1.7">مفيش بث شغال للقناة دي دلوقتي.<br>الموقع بيحدّث البثوث تلقائيًا كل ساعة.</span>';
-  el.hidden = false;
+  el.hidden = false; el.style.display = "flex";
 }
 function hideNoStream(){
   var el = document.getElementById("nostream");
-  if (el) el.hidden = true;
+  if (el) { el.hidden = true; el.style.display = "none"; }
   video.hidden = false;
 }
 function hideYoutube(){
@@ -290,7 +290,7 @@ function toast(msg){
 }
 
 function play(c, idx){
-  current = c; srcIdx = idx || 0;
+  current = c; srcIdx = idx || 0; c._pass = 0;
   video.muted = false; updateMuteBtn();
   localStorage.setItem("dish-last", c.id);
   document.getElementById("nowname").textContent = c.name;
@@ -347,8 +347,15 @@ function nextSource(){
     if (current.yt && !ytMode) { showYoutube(current); return; }
     // كل المصادر اتجربت: نستنى شوية ونعيد من الأول — من غير ما نسيب القناة أبداً
     srcIdx = 0;
-    showNoStream(current);
-    toast("مفيش بث شغال للقناة دي دلوقتي");
+    current._pass = (current._pass || 0) + 1;
+    var ch = current;
+    if (current._pass < 3) {
+      toast("المصدر وقع — بنحاول تاني…");
+      setTimeout(function () { if (current === ch) loadSource(ch.urls[0]); }, 3000);
+    } else {
+      showNoStream(current);
+      toast("مفيش بث شغال للقناة دي دلوقتي");
+    }
   }
 }
 
