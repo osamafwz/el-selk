@@ -220,5 +220,1331 @@
         "detail": "HLS networkError: manifestLoadError (HTTP 404)"
       }
     ]
+  },
+  {
+    "previous_index": 3,
+    "entry": {
+      "id": "CBC.eg",
+      "name": "CBC",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/CBC.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCB6sc84dcg6VQGB_d89sx2g"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192685+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:23.337Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:43.155Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:00:06.648Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 5,
+    "entry": {
+      "id": "DMC.eg",
+      "name": "DMC",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/DMC.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCEeFa7t5I0fqpcLGF-36TEw"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192721+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:24.337Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:50.113Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.515Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 6,
+    "entry": {
+      "id": "SadaElBalad.eg",
+      "name": "Sada El Balad",
+      "country": "EG",
+      "cats": [
+        "general",
+        "news"
+      ],
+      "logo": "assets/channel-logos/SadaElBalad.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCJWuV-EkLmRrGZ4afwUBenw"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192732+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:25.340Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:50.525Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.540Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 7,
+    "entry": {
+      "id": "ExtraNews.eg",
+      "name": "Extra News",
+      "country": "EG",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/ExtraNews.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCGyS7uRX_tmdfAgf-4tsUlg"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192742+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:26.342Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:50.937Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.579Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 10,
+    "entry": {
+      "id": "ON.eg",
+      "name": "ON E",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/ON.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCpuCos88YFmYxjHamHhEJhA"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192759+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:29.338Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:52.234Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:22.780Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 11,
+    "entry": {
+      "id": "TeN.eg",
+      "name": "TeN",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/TeN.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCIt3SC3X_6DPGsBa-9_KffA"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192769+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:29.727Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:52.661Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:22.773Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 13,
+    "entry": {
+      "id": "AlHayat.eg",
+      "name": "Al Hayat TV",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/AlHayat.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCWuj6cpZL_T1U508Y082u3g"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192778+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.188Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:53.519Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:22.785Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 15,
+    "entry": {
+      "id": "Dream.eg",
+      "name": "Dream TV",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/Dream.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCVTcEg96476pQibXX7IMdJw"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192786+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:31.342Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:54.380Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:23.288Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 68,
+    "entry": {
+      "id": "EuronewsArabic.fr",
+      "name": "Euronews Arabic",
+      "country": "FR",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/EuronewsArabic.fr.webp",
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCqr_xxiCUdqkDS1e4IIb0KA"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192798+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:11.337Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:49:34.187Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 69,
+    "entry": {
+      "id": "Alhurra.us",
+      "name": "Alhurra",
+      "country": "US",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/Alhurra.us.webp",
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCyscVWiJELkATSuU-RF2NLg"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192808+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:11.339Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:49:34.605Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 131,
+    "entry": {
+      "id": "AnwarTV2.iq",
+      "name": "Anwar TV2",
+      "country": "IQ",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/AnwarTV2.iq.webp",
+      "urls": [],
+      "quality": "720p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCpuEBs3psNdURAGxFjMi4DQ"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192820+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:18.527Z",
+        "result": "no_live_id",
+        "detail": "HLS mediaError: bufferStalledError"
+      },
+      {
+        "at": "2026-12-12T16:52:24.445Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 156,
+    "entry": {
+      "id": "CTV.eg",
+      "name": "CTV Egypt",
+      "country": "EG",
+      "cats": [
+        "religious"
+      ],
+      "logo": "assets/channel-logos/CTV.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCYohbAToXhhGvZONgZ1xAGw"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192830+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:35.337Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:53:30.550Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:00:38.182Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 259,
+    "entry": {
+      "id": "ONLive.eg",
+      "name": "ON Live",
+      "country": "EG",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/ONLive.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCZghOmDezc6OCMzdPaL-j2Q"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192860+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:44:15.719Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:57:20.685Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:00:59.180Z",
+        "result": "no_live_id",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      }
+    ]
+  },
+  {
+    "previous_index": 325,
+    "entry": {
+      "id": "ZamalekTV.eg",
+      "name": "Zamalek TV",
+      "country": "EG",
+      "cats": [
+        "sports"
+      ],
+      "logo": "assets/channel-logos/ZamalekTV.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCeFU0ebL1MK2KlBFniRs6Iw"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192872+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:46:10.098Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:58:56.515Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:13.624Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 360,
+    "entry": {
+      "id": "yt_AlSumaria",
+      "name": "Al Sumaria",
+      "country": "IQ",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCWhdSvXarykqCL4fqS3rm1Q",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlSumaria.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192882+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.664Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:48.786Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 361,
+    "entry": {
+      "id": "yt_AlForat",
+      "name": "Al Forat",
+      "country": "IQ",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCFo8JxkUQwUsiRdIPQCINSQ",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlForat.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192891+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.665Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:48.798Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 362,
+    "entry": {
+      "id": "yt_AlMajdTV",
+      "name": "Al Majd TV",
+      "country": "SA",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCwrOzs_R_1zmb5HZr3DDilg",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlMajdTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192898+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.979Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:48.807Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 363,
+    "entry": {
+      "id": "yt_AlRahmaTV",
+      "name": "Al Rahma TV",
+      "country": "EG",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCfCkZOT3OHqnB_nvh3oIyDg",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlRahmaTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192907+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.145Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.342Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:14.586Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 365,
+    "entry": {
+      "id": "yt_SunnahTV",
+      "name": "Sunnah TV",
+      "country": "SA",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCROKYPep-UuODNwyipe6JMw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_SunnahTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192916+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.155Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.382Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 366,
+    "entry": {
+      "id": "yt_MajidTV",
+      "name": "Majid TV",
+      "country": "AE",
+      "cats": [
+        "kids"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCrvTAKeiHkB-ZTKxVBtk48A",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_MajidTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192925+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.444Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.421Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 367,
+    "entry": {
+      "id": "yt_ToyorAlJanah",
+      "name": "Toyor Al Janah",
+      "country": "JO",
+      "cats": [
+        "kids"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCozAuGJZ5MPoijz8IE_1Gtw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_ToyorAlJanah.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.192932+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.654Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.534Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 368,
+    "entry": {
+      "id": "yt_MBC2",
+      "name": "MBC 2",
+      "country": "AE",
+      "cats": [
+        "movies"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCC22GST1xmjAYNs8D_n6Vyw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_MBC2.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193025+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.652Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.333Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 370,
+    "entry": {
+      "id": "yt_SamaDubai",
+      "name": "Sama Dubai",
+      "country": "AE",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCpTncbkcIjS0v51sJz2jhsg",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_SamaDubai.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193037+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.914Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.955Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 371,
+    "entry": {
+      "id": "yt_NoorDubai",
+      "name": "Noor Dubai",
+      "country": "AE",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCFk_TvqG1qQ72fl4mDI23Lw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_NoorDubai.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193046+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.127Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:50.149Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 372,
+    "entry": {
+      "id": "yt_FujairahTV",
+      "name": "Fujairah TV",
+      "country": "AE",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCZ0l1Mo8gvMNp8vUlKfALoQ",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_FujairahTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193053+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.158Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.957Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 374,
+    "entry": {
+      "id": "yt_RoyaTV",
+      "name": "Roya TV",
+      "country": "JO",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UC_0F7pdI2lfiEGF0Lpa269Q",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_RoyaTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193062+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.377Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:49.985Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 375,
+    "entry": {
+      "id": "yt_LBCI",
+      "name": "LBCI",
+      "country": "LB",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCpE6gpKewomi17XDyPfpFjA",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_LBCI.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193070+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.650Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:50.021Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 376,
+    "entry": {
+      "id": "yt_OTVLebanon",
+      "name": "OTV Lebanon",
+      "country": "LB",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCJu-0vnWt0wFMQuLsjzwjRQ",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_OTVLebanon.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193077+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.635Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.131Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 377,
+    "entry": {
+      "id": "yt_NBNLebanon",
+      "name": "NBN Lebanon",
+      "country": "LB",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCBWLHGMK10ebd2jndWUnHdw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_NBNLebanon.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193086+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.759Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.509Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 378,
+    "entry": {
+      "id": "yt_NessmaTV",
+      "name": "Nessma TV",
+      "country": "TN",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UC-48PCT3flS86JkLzxlTA9g",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_NessmaTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193093+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:08.921Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.466Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 379,
+    "entry": {
+      "id": "yt_ElhiwarEttounsi",
+      "name": "Elhiwar Ettounsi",
+      "country": "TN",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCXzmMkXaHxMVlutDBD8goHA",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_ElhiwarEttounsi.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193101+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.127Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.488Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 381,
+    "entry": {
+      "id": "yt_EchoroukNews",
+      "name": "Echorouk News",
+      "country": "DZ",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCI1x-9TX2eCgrBzZGJLeyNQ",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_EchoroukNews.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193108+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.297Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.552Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 384,
+    "entry": {
+      "id": "yt_AlhurraIraq",
+      "name": "Alhurra Iraq",
+      "country": "IQ",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCTkMv4UVWC7bpnO1edsrB9A",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlhurraIraq.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193116+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.632Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:50.962Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 385,
+    "entry": {
+      "id": "yt_AlNaharNoor",
+      "name": "Al Nahar Noor",
+      "country": "EG",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCoHGdpICccZGR6qK7KyMoFw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlNaharNoor.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193124+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.825Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.990Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:15.008Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 386,
+    "entry": {
+      "id": "yt_AlAssemaTV",
+      "name": "Al Assema TV",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UC0J1X-F06-oKDgMMYzQkiDQ",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlAssemaTV.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193132+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.899Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.997Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:15.094Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 387,
+    "entry": {
+      "id": "yt_AlGhadAlMushriq",
+      "name": "Al Ghad Al Mushriq",
+      "country": "EG",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCsCfuMnReJHhsfIaHxvbr7w",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlGhadAlMushriq.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193140+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:10.033Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.996Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:15.470Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 388,
+    "entry": {
+      "id": "yt_CBCSofra",
+      "name": "CBC Sofra",
+      "country": "EG",
+      "cats": [
+        "cooking"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCCdCsHQRURiTXwDwwW6fx0w",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_CBCSofra.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193149+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:10.080Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:51.043Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:15.559Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 389,
+    "entry": {
+      "id": "yt_PanoramaFilm",
+      "name": "Panorama Film",
+      "country": "EG",
+      "cats": [
+        "movies"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCRMxoyMRlapufZlnQeR7mnw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_PanoramaFilm.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193156+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:10.252Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:51.160Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:15.898Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 390,
+    "entry": {
+      "id": "yt_RotanaCinema",
+      "name": "Rotana Cinema",
+      "country": "SA",
+      "cats": [
+        "movies"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UC39t9YJ_RzgKmmAkq19lhYw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_RotanaCinema.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193163+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:10.317Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:51.167Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
+  },
+  {
+    "previous_index": 391,
+    "entry": {
+      "id": "yt_ZeeAlwan",
+      "name": "Zee Alwan",
+      "country": "AE",
+      "cats": [
+        "series"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "",
+      "ytc": "UCe03OwhgThuZX3l90gGHz6A",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_ZeeAlwan.webp"
+    },
+    "reason": "YouTube-only entry. No current YouTube video ID and no direct source in the deployed catalog; the player shows no broadcast. Archived per the current instruction to take inactive channels off the site.",
+    "archived_at": "2026-12-12T17:07:11.193170+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:10.451Z",
+        "result": "no_live_id",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:51.463Z",
+        "result": "no_live_id",
+        "detail": null
+      }
+    ]
   }
 ]
