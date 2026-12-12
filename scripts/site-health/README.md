@@ -1,0 +1,64 @@
+# Site health: proving every card plays
+
+The site must never offer a card that does not play. This folder holds the tools that
+enforce that, and the rules that go with them.
+
+## What counts as proof
+
+Only a real browser, loading the deployed site, and reading the player state counts.
+
+    videoWidth > 0            -> plays
+    the YouTube iframe shown  -> youtube (cannot be verified from a server; leave it)
+    the no-broadcast state    -> dead, remove it
+
+Server-side checks (does the manifest answer, does the first segment answer) are a
+screening heuristic only. They lie in both directions: a channel that answers can
+still show no picture, and a channel that plays can fail the segment probe because
+the first segment in the playlist has rolled off. Never remove a card on a
+server-side reading alone.
+
+## The sweep
+
+    node scripts/site-health/sweep_live.mjs
+
+It reads the channel list straight out of `index.html`, opens the deployed site in a
+mobile-sized browser, searches for each channel by name, opens it, waits 9 seconds
+and records the player state. It appends one JSON line per channel to
+`/tmp/elselk/live_sweep.jsonl` and skips anything already recorded there, so it
+resumes where it stopped. A line named `__DONE__` means the pass is complete.
+
+The whole site is ~310 channels and a full pass takes roughly 90 minutes of
+continuous browser time, so it normally spans several sessions.
+
+## Removing a channel
+
+Follow the convention already in the repo:
+
+1. Append the full channel record to `scripts/removed-channels.json` with a `reason`
+   that states what was observed, plus `archived_at` and an `attempts` entry.
+2. Remove the entry from `CHANNELS` in `index.html` and from any `FEATURED` list.
+3. Delete its logo only if nothing else references it.
+4. `node --check` the extracted inline script before committing.
+5. Commit, push, wait for GitHub Pages, then re-open the deployed site and confirm
+   the card is gone and the rest still play.
+
+## Adding a channel
+
+Nothing goes up unless it played in the browser during the same session. Arabic
+channels should come from Arabic-market sources. Streams that wrap every segment in
+an ad beacon, or come from a FAST advertising platform, do not play for the user in
+Egypt even when they play here; see the notes in `removed-channels.json`.
+
+## YouTube-based cards
+
+Some Arabic channels are carried as YouTube live embeds (`yt` for a video id, `ytc`
+for a channel id). They cannot be verified from a server: the embed only works in a
+real browser. For the Egyptian set, check the official channel's live page
+(`https://www.youtube.com/channel/<id>/live`) and only add a card while that channel
+is actually broadcasting.
+
+## Coordination
+
+Only one pass may run at a time, because two passes would race on commits. The task
+agent that owns the current window says so in its report; do not start a pass while
+another is mid-flight.
