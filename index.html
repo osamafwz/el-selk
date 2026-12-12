@@ -38,6 +38,13 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .tv-wrap:fullscreen .tv-stand-wrap{display:none}
 .tv-wrap:fullscreen .tv-main{position:absolute;inset:0}
 .tv-wrap:fullscreen .screen{left:0;top:0;width:100%;height:100%}
+.tv-wrap.theater{position:fixed;inset:0;z-index:999;border:0;border-radius:0;background:#000}
+.tv-wrap.theater .tv-bg{display:none}
+.tv-wrap.theater .tv-stand-wrap{display:none}
+.tv-wrap.theater .tv-main{position:absolute;inset:0}
+.tv-wrap.theater .screen{left:0;top:0;width:100%;height:100%}
+.theater-exit{display:none;position:absolute;top:12px;inset-inline-start:12px;z-index:5;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px;font-family:inherit;font-weight:700;cursor:pointer}
+.tv-wrap.theater .theater-exit{display:block}
 .player-wrap video{width:100%;height:100%;display:block;background:#000}
 .player-wrap video[hidden]{display:none}
 .player-wrap iframe{width:100%;height:100%;display:block;border:0;background:#000}
@@ -106,6 +113,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
       </div>
     </div>
     <div class="tv-stand-wrap" id="tvstandwrap"><img src="assets/tv-stand.jpg" alt="" id="tvstand"></div>
+    <button class="theater-exit" id="theaterexit">✕ تصغير الشاشة</button>
   </div>
   <div class="nowbar">
     <span class="live"><i></i> مباشر</span>
@@ -329,14 +337,26 @@ function tryPlay(){
 bigplay.onclick = () => { bigplay.hidden = true; video.play(); };
 video.addEventListener("playing", () => { bigplay.hidden = true; });
 document.getElementById("fsbtn").onclick = () => {
-  if (document.fullscreenElement) { document.exitFullscreen(); return; }
   const w = document.getElementById("tvwrap");
-  const fail = () => { if (!document.fullscreenElement) toast("المتصفح مش بيسمح بملء الشاشة من هنا — استخدم زر ملء الشاشة في المشغّل نفسه"); };
+  const fsbtn = document.getElementById("fsbtn");
+  if (document.fullscreenElement) { document.exitFullscreen(); return; }
+  if (w.classList.contains("theater")) { w.classList.remove("theater"); fsbtn.textContent = "⛶ ملء الشاشة"; return; }
+  const enterTheater = () => { w.classList.add("theater"); fsbtn.textContent = "⛶ تصغير الشاشة"; };
   try {
     const p = w.requestFullscreen();
-    if (p && p.catch) p.catch(() => { try { const p2 = video.requestFullscreen(); if (p2 && p2.catch) p2.catch(fail); } catch (e) { fail(); } });
-  } catch (e) { fail(); }
+    if (p && p.catch) p.catch(() => enterTheater());
+  } catch (e) { enterTheater(); }
 };
+document.getElementById("theaterexit").onclick = () => {
+  document.getElementById("tvwrap").classList.remove("theater");
+  document.getElementById("fsbtn").textContent = "⛶ ملء الشاشة";
+};
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    const w = document.getElementById("tvwrap");
+    if (w.classList.contains("theater")) { w.classList.remove("theater"); document.getElementById("fsbtn").textContent = "⛶ ملء الشاشة"; }
+  }
+});
 document.addEventListener("fullscreenchange", () => {
   document.getElementById("fsbtn").textContent = document.fullscreenElement ? "⛶ تصغير الشاشة" : "⛶ ملء الشاشة";
 });
