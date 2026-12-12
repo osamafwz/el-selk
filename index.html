@@ -53,8 +53,8 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .play-overlay[hidden]{display:none}
 .player-wrap.yt-mode .play-overlay{display:none!important}
 .play-overlay span{width:84px;height:84px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center;font-size:2rem;color:#fff;box-shadow:0 8px 30px rgba(255,111,61,.5)}
-.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:#3e4f3c;border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;max-width:90vw;text-align:center}
-.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.player-status{background:var(--panel);color:var(--txt);border-top:1px solid var(--line);padding:6px 12px;text-align:center;font-size:.82rem;line-height:1.45;overflow-wrap:anywhere}
+.player-status:empty{display:none}
 .nowbar{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--panel);flex-wrap:nowrap}
 .nowbar .live{display:inline-flex;align-items:center;gap:6px;background:var(--live);color:#fff;font-weight:700;font-size:.75rem;border-radius:6px;padding:4px 10px}
 .nowbar .live i{width:8px;height:8px;border-radius:50%;background:#fff}
@@ -127,10 +127,10 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
     <button id="fsbtn" aria-label="ملء الشاشة" title="ملء الشاشة">⛶</button>
     <button id="favbtn" aria-label="المفضلة" title="المفضلة">☆</button>
   </div>
+  <div class="player-status" id="toast" role="status" aria-atomic="true"></div>
   </div>
 </div>
 <main>
-  <div class="toast" id="toast"></div>
   <div class="maintabs" id="maintabs"></div>
   <div class="cats" id="cats"></div>
   <div class="grid" id="grid"></div>
@@ -151,6 +151,7 @@ const video = document.getElementById("v");
 const ytFrame = document.getElementById("yt");
 let ytMode = false;
 function showYoutube(c){
+  clearPlayerStatus();
   hideNoStream();
   // بديل يوتيوب: بث القناة الرسمي المباشر — بيشتغل لما مفيش بث ستريم عام
   ytMode = true;
@@ -161,9 +162,9 @@ function showYoutube(c){
   var ytBase = /^[A-Za-z0-9_-]{11}$/.test(c.yt) ? "https://www.youtube.com/embed/" + c.yt : "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt);
   ytFrame.src = ytBase + "?autoplay=1&mute=0&rel=0&playsinline=1&_t=" + Date.now();
   ytFrame.hidden = false;
-  toast("بث يوتيوب الرسمي — مفيش بث ستريم عام للقناة دي");
 }
 function showNoStream(c){
+  clearPlayerStatus();
   if (hls) { hls.destroy(); hls = null; }
   ytMode = false; ytFrame.src = ""; ytFrame.hidden = true;
   video.pause(); video.hidden = true; bigplay.hidden = true;
@@ -329,13 +330,21 @@ function updateFavBtn(){
   b.classList.toggle("on", f);
 }
 
+function clearPlayerStatus(){
+  clearTimeout(toastT);
+  toastT = null;
+  document.getElementById("toast").textContent = "";
+}
 function toast(msg){
-  const t = document.getElementById("toast");
-  t.textContent = msg; t.classList.add("on");
-  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 3200);
+  const noStream = document.getElementById("nostream");
+  if (ytMode || (noStream && !noStream.hidden)) return;
+  clearPlayerStatus();
+  document.getElementById("toast").textContent = msg;
+  toastT = setTimeout(clearPlayerStatus, 3200);
 }
 
 function play(c, idx){
+  clearPlayerStatus();
   current = c; srcIdx = idx || 0; c._pass = 0;
   video.muted = false; forcedMute = false; updateMuteBtn();
   localStorage.setItem("dish-last", c.id);
@@ -402,7 +411,6 @@ function nextSource(){
       setTimeout(function () { if (current === ch) loadSource(ch.urls[0]); }, 3000);
     } else {
       showNoStream(current);
-      toast("مفيش بث شغال للقناة دي دلوقتي");
     }
   }
 }
@@ -428,6 +436,7 @@ function tryPlay(){
 }
 bigplay.onclick = () => { bigplay.hidden = true; userGesture = true; video.muted = false; forcedMute = false; updateMuteBtn(); video.play().catch(()=>{}); };
 video.addEventListener("playing", () => {
+  if (!forcedMute) clearPlayerStatus();
   bigplay.hidden = true;
   if (!video.muted && forcedMute) { forcedMute = false; }
   updateMuteBtn();
