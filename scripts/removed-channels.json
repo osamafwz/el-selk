@@ -2699,5 +2699,140 @@
         "detail": "HLS networkError: manifestLoadError"
       }
     ]
+  },
+  {
+    "previous_index": 159,
+    "entry": {
+      "id": "INews.iq",
+      "name": "I News",
+      "country": "IQ",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/INews.iq.webp",
+      "urls": [
+        "https://live.i-news.tv/hls/stream.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Configured source repeatedly failed in the deployed player and returned HTTP 404 on independent recheck.",
+    "archived_at": "2026-12-12T17:31:57.703609+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:42:58.632Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:54:13.961Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:06:08.176Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:15:27.801Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:18:00.824Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:21:05.796Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:25:24.293Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:27:30.135Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:29:57.431Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 285,
+    "entry": {
+      "id": "WasatTV.ly",
+      "name": "Wasat TV",
+      "country": "LY",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/WasatTV.ly.webp",
+      "urls": [
+        "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCTjGk6smzE1z4P_nI8dUqJw"
+    },
+    "reason": "Repeated segment-load failures in the deployed player. The published playlist loads but segment HTTP requests are denied (403); the official YouTube Streams tab has no active broadcast.",
+    "archived_at": "2026-12-12T17:31:57.703647+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:46:12.623Z",
+        "result": "timeout",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:02.547Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:09:43.552Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:16:53.332Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:18:08.146Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:22:43.889Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:28:18.975Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:31:01.819Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:18:19.329328+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCTjGk6smzE1z4P_nI8dUqJw/streams"
+      }
+    ]
   }
 ]
