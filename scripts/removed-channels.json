@@ -2335,5 +2335,369 @@
         "detail": "HLS networkError: manifestLoadError"
       }
     ]
+  },
+  {
+    "previous_index": 21,
+    "entry": {
+      "id": "RotanaKhalijia.sa",
+      "name": "Rotana Khalijia",
+      "country": "SA",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/RotanaKhalijia.sa.webp",
+      "urls": [
+        "https://rotana.hibridcdn.net/rotana/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327641+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:46.355Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:48:16.815Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:02:52.628Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:12:59.983Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:33.706Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:23:38.784Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 22,
+    "entry": {
+      "id": "RotanaDrama.sa",
+      "name": "Rotana Drama",
+      "country": "SA",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/RotanaDrama.sa.webp",
+      "urls": [
+        "https://rotana.hibridcdn.net/rotana/drama_net-7Y83PP5adWixDF93/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327668+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:46.356Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:48:16.829Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:02:59.059Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:13:06.407Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:33.691Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:23:39.626Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 23,
+    "entry": {
+      "id": "RotanaComedy.sa",
+      "name": "Rotana Comedy",
+      "country": "SA",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/RotanaComedy.sa.webp",
+      "urls": [
+        "https://rotana.hibridcdn.net/rotana/comedy_net-7Y83PP5adWixDF93/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327681+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:46.349Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:48:16.853Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:03:05.478Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:13:09.779Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:34.135Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:23:45.201Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 27,
+    "entry": {
+      "id": "AlJazeeraDocumentary.qa",
+      "name": "Al Jazeera Documentary",
+      "country": "QA",
+      "cats": [
+        "documentary"
+      ],
+      "logo": "assets/channel-logos/AlJazeeraDocumentary.qa.webp",
+      "urls": [
+        "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
+        "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8",
+        "https://live-hls-web-ajd-fa.thehlive.com/AJD/index.m3u8",
+        "https://live-hls-web-ajd.getaj.net/AJD/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327691+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:51.208Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:48:16.954Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:29.305Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:13:09.779Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:34.161Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:23:46.042Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 43,
+    "entry": {
+      "id": "CNA.dz",
+      "name": "CNA",
+      "country": "DZ",
+      "cats": [
+        "religious"
+      ],
+      "logo": "assets/channel-logos/CNA.dz.webp",
+      "urls": [
+        "https://live.creacast.com/cna/stream/playlist.m3u8",
+        "https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8"
+      ],
+      "quality": "360p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327701+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:02.363Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:49:20.350Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:03:24.730Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:13:55.510Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:57.312Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:24:07.688Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 226,
+    "entry": {
+      "id": "NationalGeographicAbuDhabi.ae",
+      "name": "National Geographic Abu Dhabi",
+      "country": "AE",
+      "cats": [
+        "documentary"
+      ],
+      "logo": "assets/channel-logos/NationalGeographicAbuDhabi.ae.webp",
+      "urls": [
+        "https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/national_geo/national_geo_hls_nd/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCLiTe0aOHShx7hXGyqZ9UIw"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327721+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:44:14.104Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 403)"
+      },
+      {
+        "at": "2026-12-12T16:56:56.208Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 403)"
+      },
+      {
+        "at": "2026-12-12T17:00:59.567Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 403)"
+      },
+      {
+        "at": "2026-12-12T17:16:15.039Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 403)"
+      },
+      {
+        "at": "2026-12-12T17:22:07.015Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 403)"
+      },
+      {
+        "at": "2026-12-12T17:18:19.329258+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCLiTe0aOHShx7hXGyqZ9UIw/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 264,
+    "entry": {
+      "id": "RotanaCinemaEgypt.eg",
+      "name": "Rotana Cinema Egypt",
+      "country": "EG",
+      "cats": [
+        "movies"
+      ],
+      "logo": "assets/channel-logos/RotanaCinemaEgypt.eg.webp",
+      "urls": [
+        "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured direct source(s) returned HTTP 403 in the manifest check with the site origin and repeatedly failed in the deployed player. This records site playback failure from the test environment, not proof the broadcaster is offline everywhere.",
+    "archived_at": "2026-12-12T17:25:55.327732+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:45:45.722Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:57:56.775Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:05.999Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:16:31.905Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:22:12.760Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
   }
 ]
