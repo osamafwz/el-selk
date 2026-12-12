@@ -3330,5 +3330,72 @@
         "detail": "https://www.youtube.com/channel/UCJu-0vnWt0wFMQuLsjzwjRQ/streams"
       }
     ]
+  },
+  {
+    "previous_index": 6,
+    "entry": {
+      "id": "ElMehwar.eg",
+      "name": "El Mehwar",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/ElMehwar.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-elmehwar/tracks-v1a1/mono.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "VZCWUdJQU0Y",
+      "region": "ar"
+    },
+    "reason": "Only direct source has invalid TLS hostname. The exact fallback ID VZCWUdJQU0Y showed an obsolete waiting slate dated April 5, 2020, in the deployed embed; no current broadcast verified.",
+    "archived_at": "2026-12-12T17:36:39.836125+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.613Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:53.943Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:00:23.295Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:12:44.208Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:19:27.682Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:23:32.768Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:26:48.385Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:28:49.289Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:32:45.824Z",
+        "result": "youtube_unverified",
+        "detail": null
+      }
+    ]
   }
 ]
