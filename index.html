@@ -14,7 +14,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--txt);font-family:'Cairo',system-ui,sans-serif;min-height:100vh}
 a{color:inherit}
-header{position:sticky;top:0;z-index:50;background:rgba(10,14,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{background:rgba(10,14,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .hwrap{max-width:1200px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px}
 .logo svg{width:40px;height:40px;flex:0 0 auto}
@@ -27,7 +27,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,14,19,.92);backdrop-f
 .count{font-size:.8rem;color:var(--muted);white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:16px}
 .player-wrap{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
-.sticky-player{position:sticky;top:0;z-index:60;background:var(--bg);padding:8px 0 10px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.pinned-top{position:sticky;top:0;z-index:60;background:var(--bg);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.player-block{max-width:1200px;margin:0 auto;padding:8px 16px 10px}
 .tv-main{position:relative;aspect-ratio:1197/561}
 .tv-main .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .tv-main .screen{position:absolute;left:16%;top:9%;width:68%;height:81.5%;background:#000;overflow:hidden}
@@ -84,6 +85,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
 </style>
 </head>
 <body>
+<div class="pinned-top">
 <header>
   <div class="hwrap">
     <div class="logo">
@@ -96,8 +98,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
     </div>
   </div>
 </header>
-<main>
-  <div class="sticky-player">
+  <div class="player-block">
   <div class="player-wrap tv-wrap" id="tvwrap">
     <div class="tv-main">
       <img class="tv-bg" src="assets/tv-top.jpg" alt="">
@@ -119,6 +120,8 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
     <button id="favbtn">☆ أضف للمفضلة</button>
   </div>
   </div>
+</div>
+<main>
   <div class="toast" id="toast"></div>
   <div class="maintabs" id="maintabs"></div>
   <div class="cats" id="cats"></div>
