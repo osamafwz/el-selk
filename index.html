@@ -55,12 +55,12 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .play-overlay span{width:84px;height:84px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center;font-size:2rem;color:#fff;box-shadow:0 8px 30px rgba(255,111,61,.5)}
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:#3e4f3c;border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-.nowbar{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--panel);flex-wrap:wrap}
+.nowbar{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--panel);flex-wrap:nowrap}
 .nowbar .live{display:inline-flex;align-items:center;gap:6px;background:var(--live);color:#fff;font-weight:700;font-size:.75rem;border-radius:6px;padding:4px 10px}
 .nowbar .live i{width:8px;height:8px;border-radius:50%;background:#fff}
-.nowbar h2{font-size:1.15rem;font-weight:900}
+.nowbar h2{min-width:0;flex:1 1 0%;font-size:1.05rem;font-weight:700;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nowbar .meta{color:var(--muted);font-size:.85rem}
-.nowbar .sp{flex:1}
+.nowbar .sp{display:none}
 .nowbar button{background:#f3ecda;border:1px solid #f3ecda;color:#2e3b2d;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:700;cursor:pointer}
 .nowbar button.on{background:var(--acc);border-color:var(--acc)}
 .cats{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;scrollbar-width:none}
@@ -88,7 +88,8 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
 
 .nowbar .live{display:none}
 .nowbar .meta,#nowmeta{display:none}
-.nowbar button{width:34px;height:34px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;line-height:1;border:0}
+.nowbar button{flex:0 0 auto;width:34px;height:34px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;line-height:1;border:0}
+@media(max-width:640px){.nowbar{gap:6px;padding-inline:8px}.nowbar h2{font-size:clamp(.875rem,3.65vw,.95rem)}}
 </style>
 </head>
 <body>
@@ -338,7 +339,9 @@ function play(c, idx){
   current = c; srcIdx = idx || 0; c._pass = 0;
   video.muted = false; forcedMute = false; updateMuteBtn();
   localStorage.setItem("dish-last", c.id);
-  document.getElementById("nowname").textContent = c.name;
+  const nowName = document.getElementById("nowname");
+  nowName.textContent = c.name;
+  nowName.title = c.name;
   document.getElementById("nowmeta").textContent = metaParts(c).join(" • ") + (c.urls.length > 1 ? " • " + c.urls.length + " مصادر" : "") + (c.urls.length === 0 && c.yt ? " • يوتيوب" : "");
   updateFavBtn(); renderGrid();
   if (!c.urls.length && c.yt) { showYoutube(c); }
