@@ -3396,5 +3396,899 @@
     "detail": "user phone"
    }
   ]
+ },
+ {
+  "previous_index": 37,
+  "entry": {
+   "id": "GBNews.uk",
+   "name": "GB News",
+   "country": "UK",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/GBNews.uk.webp",
+   "urls": [
+    "https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 38,
+  "entry": {
+   "id": "BBCEarth.uk",
+   "name": "BBC Earth",
+   "country": "UK",
+   "cats": [
+    "documentary"
+   ],
+   "logo": "assets/channel-logos/BBCEarth.uk.webp",
+   "urls": [
+    "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 39,
+  "entry": {
+   "id": "FIFAPlus.uk",
+   "name": "FIFA+",
+   "country": "UK",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/FIFAPlus.uk.webp",
+   "urls": [
+    "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
+    "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 48,
+  "entry": {
+   "id": "ReutersTV.us",
+   "name": "Reuters TV",
+   "country": "US",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/ReutersTV.us.webp",
+   "urls": [
+    "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8",
+    "https://d5bxknkoxytmb.cloudfront.net/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 55,
+  "entry": {
+   "id": "AccuWeatherNOW.us",
+   "name": "AccuWeather NOW",
+   "country": "US",
+   "cats": [
+    "weather"
+   ],
+   "logo": "assets/channel-logos/AccuWeatherNOW.us.webp",
+   "urls": [
+    "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 109,
+  "entry": {
+   "id": "ArirangTV.kr",
+   "name": "Arirang TV",
+   "country": "KR",
+   "cats": [
+    "news",
+    "general"
+   ],
+   "logo": "assets/channel-logos/ArirangTV.kr.webp",
+   "urls": [
+    "https://freem3u.xyz/api/live/play.m3u8?vid=111"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: variant 404). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: variant 404"
+   }
+  ]
+ },
+ {
+  "previous_index": 127,
+  "entry": {
+   "id": "ClubbingTV.us",
+   "name": "Clubbing TV",
+   "country": "US",
+   "cats": [
+    "music"
+   ],
+   "logo": "assets/channel-logos/ClubbingTV.us.webp",
+   "urls": [
+    "https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 132,
+  "entry": {
+   "id": "DaystarTV.us",
+   "name": "Daystar TV",
+   "country": "US",
+   "cats": [
+    "religious"
+   ],
+   "logo": "assets/channel-logos/DaystarTV.us.webp",
+   "urls": [
+    "https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: variant 403). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: variant 403"
+   }
+  ]
+ },
+ {
+  "previous_index": 138,
+  "entry": {
+   "id": "EuronewsFrench.fr",
+   "name": "Euronews French",
+   "country": "FR",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/EuronewsFrench.fr.webp",
+   "urls": [
+    "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 139,
+  "entry": {
+   "id": "EuronewsGerman.fr",
+   "name": "Euronews German",
+   "country": "FR",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/EuronewsGerman.fr.webp",
+   "urls": [
+    "https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 144,
+  "entry": {
+   "id": "FilmRiseWestern.us",
+   "name": "FilmRise Western",
+   "country": "US",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/FilmRiseWestern.us.webp",
+   "urls": [
+    "https://dz05z8iljgvbe.cloudfront.net/master.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 302). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 302"
+   }
+  ]
+ },
+ {
+  "previous_index": 146,
+  "entry": {
+   "id": "FUELTV.pt",
+   "name": "FUEL TV",
+   "country": "PT",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/FUELTV.pt.webp",
+   "urls": [
+    "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 149,
+  "entry": {
+   "id": "GustoTV.ca",
+   "name": "Gusto TV",
+   "country": "CA",
+   "cats": [
+    "cooking"
+   ],
+   "logo": "assets/channel-logos/GustoTV.ca.webp",
+   "urls": [
+    "https://563f72af.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0d1c3RvVFZfSExT/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 186,
+  "entry": {
+   "id": "MagellanTVNow.us",
+   "name": "MagellanTV Now",
+   "country": "US",
+   "cats": [
+    "documentary"
+   ],
+   "logo": "assets/channel-logos/MagellanTVNow.us.webp",
+   "urls": [
+    "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 247,
+  "entry": {
+   "id": "RepublicTV.in",
+   "name": "Republic TV",
+   "country": "IN",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/RepublicTV.in.webp",
+   "urls": [
+    "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 263,
+  "entry": {
+   "id": "Sport1.de",
+   "name": "Sport1",
+   "country": "DE",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/Sport1.de.webp",
+   "urls": [
+    "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 267,
+  "entry": {
+   "id": "TalkTV.uk",
+   "name": "TalkTV",
+   "country": "UK",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/TalkTV.uk.webp",
+   "urls": [
+    "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 270,
+  "entry": {
+   "id": "TBN.us",
+   "name": "TBN",
+   "country": "US",
+   "cats": [
+    "religious"
+   ],
+   "logo": "assets/channel-logos/TBN.us.webp",
+   "urls": [
+    "https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 281,
+  "entry": {
+   "id": "WeatherNation.us",
+   "name": "WeatherNation",
+   "country": "US",
+   "cats": [
+    "weather"
+   ],
+   "logo": "assets/channel-logos/WeatherNation.us.webp",
+   "urls": [
+    "https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8"
+   ],
+   "quality": "",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 318,
+  "entry": {
+   "id": "CGTN.cn",
+   "name": "CGTN",
+   "country": "CN",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/CGTN.cn.webp",
+   "urls": [
+    "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 319,
+  "entry": {
+   "id": "Tastemade.us",
+   "name": "Tastemade",
+   "country": "US",
+   "cats": [
+    "cooking"
+   ],
+   "logo": "assets/channel-logos/Tastemade.us.webp",
+   "urls": [
+    "https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenaa-tm-intl-aus-rakuten-eu/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: manifest 500). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: manifest 500"
+   }
+  ]
+ },
+ {
+  "previous_index": 320,
+  "entry": {
+   "id": "BabyFirst.us",
+   "name": "BabyFirst",
+   "country": "US",
+   "cats": [
+    "kids"
+   ],
+   "logo": "assets/channel-logos/BabyFirst.us.webp",
+   "urls": [
+    "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 321,
+  "entry": {
+   "id": "CNNOriginals.us",
+   "name": "CNN Originals",
+   "country": "US",
+   "cats": [
+    "news"
+   ],
+   "logo": "assets/channel-logos/CNNOriginals.us.webp",
+   "urls": [
+    "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 322,
+  "entry": {
+   "id": "GREATMovies.gb",
+   "name": "GREAT! movies",
+   "country": "GB",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/GREATMovies.gb.webp",
+   "urls": [
+    "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 323,
+  "entry": {
+   "id": "GREATRomance.gb",
+   "name": "GREAT! romance",
+   "country": "GB",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/GREATRomance.gb.webp",
+   "urls": [
+    "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 324,
+  "entry": {
+   "id": "MovieSphere.us",
+   "name": "MovieSphere",
+   "country": "US",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/MovieSphere.us.webp",
+   "urls": [
+    "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 325,
+  "entry": {
+   "id": "MovieSphereUK.gb",
+   "name": "MovieSphere UK",
+   "country": "GB",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/MovieSphereUK.gb.webp",
+   "urls": [
+    "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (RISKY: fast-platform host). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "RISKY: fast-platform host"
+   }
+  ]
+ },
+ {
+  "previous_index": 326,
+  "entry": {
+   "id": "MovieSphereAU.au",
+   "name": "MovieSphere AU",
+   "country": "AU",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/MovieSphereAU.au.webp",
+   "urls": [
+    "https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 327,
+  "entry": {
+   "id": "NollyAfrica.ng",
+   "name": "Nolly Africa",
+   "country": "NG",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/NollyAfrica.ng.webp",
+   "urls": [
+    "https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 328,
+  "entry": {
+   "id": "Now90s00s.gb",
+   "name": "Now 90s00s",
+   "country": "GB",
+   "cats": [
+    "music"
+   ],
+   "logo": "assets/channel-logos/Now90s00s.gb.webp",
+   "urls": [
+    "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 329,
+  "entry": {
+   "id": "QwestTV.fr",
+   "name": "Qwest TV",
+   "country": "FR",
+   "cats": [
+    "music"
+   ],
+   "logo": "assets/channel-logos/QwestTV.fr.webp",
+   "urls": [
+    "https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 330,
+  "entry": {
+   "id": "9XTashan.in",
+   "name": "9X Tashan",
+   "country": "IN",
+   "cats": [
+    "music"
+   ],
+   "logo": "assets/channel-logos/9XTashan.in.webp",
+   "urls": [
+    "https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
+ },
+ {
+  "previous_index": 331,
+  "entry": {
+   "id": "9XJhakaas.in",
+   "name": "9X Jhakaas",
+   "country": "IN",
+   "cats": [
+    "music"
+   ],
+   "logo": "assets/channel-logos/9XJhakaas.in.webp",
+   "urls": [
+    "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Fails the direct-segment filter (BROKEN: ad-beacon/seg 307). Streams that wrap every segment in an ad-beacon redirect or come from a FAST advertising platform do not play on the user's phone in Egypt, confirmed against BBC News which does play. Removed so nothing is offered that cannot be watched.",
+  "archived_at": "2026-12-12T20:37:12.101202+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:37:12.101202+00:00",
+    "result": "filter_fail",
+    "detail": "BROKEN: ad-beacon/seg 307"
+   }
+  ]
  }
 ]
