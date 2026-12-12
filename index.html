@@ -36,6 +36,8 @@ main{max-width:1200px;margin:0 auto;padding:0 16px 16px}
 .scrollarea{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:env(safe-area-inset-bottom)}
 .player-block{max-width:1200px;margin:0 auto;padding:8px 16px 10px}
 .tv-main{position:relative;aspect-ratio:668/354}
+.tv-wrap{max-width:clamp(280px,calc((100dvh - 630px)*1.887),1168px);margin-inline:auto}
+.tv-wrap.theater,.tv-wrap:fullscreen{max-width:none}
 .tv-main .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .tv-main .screen{position:absolute;left:10.5%;top:5.6%;width:77.8%;height:84.2%;background:#000;overflow:hidden}
 .tv-wrap:fullscreen{background:#000;border:0;border-radius:0}
@@ -73,8 +75,9 @@ main{max-width:1200px;margin:0 auto;padding:0 16px 16px}
 .maintabs{display:flex;gap:8px;padding:6px 2px 2px}
 .maintabs button{flex:1;min-width:0;background:var(--line);border:1px solid var(--line);color:#2e3b2d;border-radius:10px;padding:11px 8px;font-family:inherit;font-weight:900;font-size:.85rem;line-height:1.2;white-space:nowrap;cursor:pointer}
 .maintabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.card{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start}
+.grid{display:grid;grid-template-rows:repeat(2,min-content);grid-auto-flow:column;grid-auto-columns:clamp(150px,46%,220px);gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding-bottom:6px;scrollbar-width:none}
+.grid::-webkit-scrollbar{display:none}
+.card{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start;scroll-snap-align:start}
 .card:hover{transform:translateY(-2px);border-color:var(--acc)}
 .card.playing{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
 .card .thumb{height:86px;display:flex;align-items:center;justify-content:center;background:#fff;padding:10px}
@@ -87,7 +90,8 @@ main{max-width:1200px;margin:0 auto;padding:0 16px 16px}
 .card .star.fav{color:var(--acc2)}
 .empty{padding:40px 10px;text-align:center;color:var(--muted)}
 footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-size:.82rem;line-height:1.9;background:var(--line);border-radius:14px;margin-top:10px}
-@media(max-width:640px){.logo h1{font-size:1.2rem}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}.card .thumb{height:70px}}
+.scrollarea>footer{display:none}
+@media(max-width:640px){.logo h1{font-size:1.2rem}.card .thumb{height:70px}}
 
 .nowbar .live{display:none}
 .nowbar .meta,#nowmeta{display:none}
@@ -325,6 +329,7 @@ function renderGrid(){
     d.onclick = () => play(c);
     grid.appendChild(d);
   });
+  grid.scrollLeft = 0;
 }
 
 function updateFavBtn(){
@@ -476,6 +481,7 @@ document.getElementById("favbtn").onclick = () => {
   saveFavs(); updateFavBtn(); renderGrid();
 };
 document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim(); renderGrid(); });
+grid.addEventListener("wheel", e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { grid.scrollLeft -= e.deltaY; e.preventDefault(); } }, { passive: false });
 
 renderMainTabs(); renderCats(); renderGrid(); updateMuteBtn();
 const first = CHANNELS.find(c => c.id === last) || CHANNELS.find(c => c.name === "Al Jazeera") || CHANNELS[0];
