@@ -182,10 +182,22 @@ function play(c, idx){
   document.querySelector(".player-wrap").scrollIntoView({behavior:"smooth", block:"start"});
 }
 
+function hasNativeHls(){ return !!video.canPlayType && !!video.canPlayType("application/vnd.apple.mpegurl"); }
+let hlsFallbackTried = false;
+function loadHlsFallback(cb){
+  if (hlsFallbackTried) { nextSource(); return; }
+  hlsFallbackTried = true;
+  const s = document.createElement("script");
+  s.src = "https://unpkg.com/hls.js@1.5.13/dist/hls.min.js";
+  s.onload = () => { if (typeof Hls !== "undefined") cb(); else nextSource(); };
+  s.onerror = () => nextSource();
+  document.head.appendChild(s);
+}
+
 function loadSource(url){
   if (hls) { hls.destroy(); hls = null; }
   video.removeAttribute("src"); video.load();
-  if (Hls.isSupported()) {
+  if (typeof Hls !== "undefined" && Hls.isSupported()) {
     hls = new Hls({maxBufferLength: 30, manifestLoadingMaxRetry: 1, levelLoadingMaxRetry: 1, fragLoadingMaxRetry: 1,
       manifestLoadPolicy: {default: {maxTimeToFirstByteMs: 10000, maxLoadTimeMs: 15000}},
       levelLoadPolicy: {default: {maxTimeToFirstByteMs: 10000, maxLoadTimeMs: 15000}}});
@@ -193,7 +205,9 @@ function loadSource(url){
     hls.attachMedia(video);
     hls.on(Hls.Events.ERROR, (e, data) => { if (data.fatal) nextSource(); });
     hls.on(Hls.Events.MANIFEST_PARSED, () => tryPlay());
-  } else if (video.canPlayType("application/vnd.apple.mpegurl")) {
+  } else if (typeof Hls === "undefined" && !hasNativeHls()) {
+    loadHlsFallback(() => loadSource(url));
+  } else if (hasNativeHls()) {
     video.src = url;
     video.addEventListener("loadedmetadata", tryPlay, {once:true});
     video.addEventListener("error", () => nextSource(), {once:true});
