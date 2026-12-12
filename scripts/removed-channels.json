@@ -3369,5 +3369,32 @@
     "detail": "user phone"
    }
   ]
+ },
+ {
+  "previous_index": 322,
+  "entry": {
+   "id": "AMCThrillers.us",
+   "name": "AMC Thrillers",
+   "country": "US",
+   "cats": [
+    "movies"
+   ],
+   "logo": "assets/channel-logos/AMCThrillers.us.webp",
+   "urls": [
+    "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d/?X-Plex-Token=pFLRxXztmy_MHCBdx1ky"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "world"
+  },
+  "reason": "Plex free channel. Played in the browser from a US address but the user reported it does not play on his phone, same as the Samsung feed before it. Both are US-only services; removed along with that whole family.",
+  "archived_at": "2026-12-12T20:30:51.818085+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T20:30:51.818109+00:00",
+    "result": "reported_not_playing",
+    "detail": "user phone"
+   }
+  ]
  }
 ]
