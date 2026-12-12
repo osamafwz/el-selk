@@ -1546,5 +1546,458 @@
         "detail": null
       }
     ]
+  },
+  {
+    "previous_index": 4,
+    "entry": {
+      "id": "AlAhlyTV.eg",
+      "name": "Al Ahly TV",
+      "country": "EG",
+      "cats": [
+        "sports"
+      ],
+      "logo": "assets/channel-logos/AlAhlyTV.eg.webp",
+      "urls": [],
+      "quality": "1080p",
+      "yt": "6j5qBuw_BDY",
+      "region": "ar",
+      "ytc": "UCmeqakSoEdmxEtTnCFSbunw"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717340+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:27.342Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:47:51.357Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:00:13.963Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.093233+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCmeqakSoEdmxEtTnCFSbunw/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 63,
+    "entry": {
+      "id": "AbdulmajeedAbdullah.sa",
+      "name": "Abdulmajeed Abdullah",
+      "country": "SA",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/AbdulmajeedAbdullah.sa.webp",
+      "urls": [
+        "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Only configured HLS source produced no frame in three rounds; all tested rendition playlists returned HTTP 404.",
+    "archived_at": "2026-12-12T17:11:40.717429+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:19.337Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:49:48.952Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:03:53.981Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 198,
+    "entry": {
+      "id": "KurdistanTV.iq",
+      "name": "Kurdistan TV",
+      "country": "IQ",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/KurdistanTV.iq.webp",
+      "urls": [
+        "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"
+      ],
+      "quality": "720p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Only configured HLS source produced no frame in three rounds; all tested rendition playlists returned HTTP 404.",
+    "archived_at": "2026-12-12T17:11:40.717450+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:43:44.385Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:56:21.607Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:06:20.280Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 228,
+    "entry": {
+      "id": "MohammedAbdo.sa",
+      "name": "Mohammed Abdo",
+      "country": "SA",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/MohammedAbdo.sa.webp",
+      "urls": [
+        "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Only configured HLS source produced no frame in three rounds; all tested rendition playlists returned HTTP 404.",
+    "archived_at": "2026-12-12T17:11:40.717462+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:44:07.670Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:56:50.274Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:06:43.573Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 268,
+    "entry": {
+      "id": "RashidAlMajed.sa",
+      "name": "Rashid AlMajed",
+      "country": "SA",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/RashidAlMajed.sa.webp",
+      "urls": [
+        "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Only configured HLS source produced no frame in three rounds; all tested rendition playlists returned HTTP 404.",
+    "archived_at": "2026-12-12T17:11:40.717474+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:45:46.464Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:58:03.765Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:08:47.589Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 338,
+    "entry": {
+      "id": "add358",
+      "name": "Hala London",
+      "country": "",
+      "cats": [
+        "music",
+        "general"
+      ],
+      "urls": [
+        "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar",
+      "logo": "assets/channel-logos/add358.webp"
+    },
+    "reason": "Only configured HLS source produced no frame in three rounds; the master playlist now returns HTTP 404.",
+    "archived_at": "2026-12-12T17:11:40.717487+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:13.319Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:28.877Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:10:20.048Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      }
+    ]
+  },
+  {
+    "previous_index": 341,
+    "entry": {
+      "id": "yt_AlResala",
+      "name": "Al Resala",
+      "country": "EG",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "OD2vsz_uzv0",
+      "ytc": "UCtFKCoLm69Wj0RJdYHpsvyA",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlResala.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717497+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.144Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:29.298Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:14.052Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.095331+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCtFKCoLm69Wj0RJdYHpsvyA/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 342,
+    "entry": {
+      "id": "yt_AlJadeed",
+      "name": "Al Jadeed",
+      "country": "LB",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "h7Cwo1RChxk",
+      "ytc": "UC5f_fxJa5G9AR9L3J5Z2I4A",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlJadeed.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717507+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.152Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:48.791Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.095439+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UC5f_fxJa5G9AR9L3J5Z2I4A/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 343,
+    "entry": {
+      "id": "yt_2MTV",
+      "name": "2M TV",
+      "country": "MA",
+      "cats": [
+        "general"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "fB51PAiOczY",
+      "ytc": "UClozwh5URilIQpDFeXch8qw",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_2MTV.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717515+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.143Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:48.800Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.402612+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UClozwh5URilIQpDFeXch8qw/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 344,
+    "entry": {
+      "id": "yt_AlkarmaTV",
+      "name": "Alkarma TV",
+      "country": "EG",
+      "cats": [
+        "religious"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "M16JiP4mT2w",
+      "ytc": "UC5Wg4iRzxClhF0hotby9owg",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_AlkarmaTV.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717523+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:06.502Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:48.793Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:01:14.537Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.407130+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UC5Wg4iRzxClhF0hotby9owg/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 347,
+    "entry": {
+      "id": "yt_MBCAction",
+      "name": "MBC Action",
+      "country": "AE",
+      "cats": [
+        "movies"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "fdJLNCjK_-U",
+      "ytc": "UCNYIXeDQovRVy0TlmSta2Ow",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_MBCAction.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717531+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:07.643Z",
+        "result": "no_live_id",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:59:49.365Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:16.623843+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCNYIXeDQovRVy0TlmSta2Ow/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 349,
+    "entry": {
+      "id": "yt_EnnaharTV",
+      "name": "Ennahar TV",
+      "country": "DZ",
+      "cats": [
+        "news"
+      ],
+      "urls": [],
+      "quality": "",
+      "yt": "OJvgwtmfMZw",
+      "ytc": "UC57OCoLoU6zAtBdJOmwg2vA",
+      "region": "ar",
+      "logo": "assets/channel-logos/yt_EnnaharTV.webp"
+    },
+    "reason": "YouTube-only source. Official verified Streams tab shows no active broadcast, and the selected ID is missing from it or is a replay.",
+    "archived_at": "2026-12-12T17:11:40.717556+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:47:09.181Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:59:50.481Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:11:17.004615+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UC57OCoLoU6zAtBdJOmwg2vA/streams"
+      }
+    ]
   }
 ]
