@@ -2834,5 +2834,501 @@
         "detail": "https://www.youtube.com/channel/UCTjGk6smzE1z4P_nI8dUqJw/streams"
       }
     ]
+  },
+  {
+    "previous_index": 34,
+    "entry": {
+      "id": "ABCNewsLive.us",
+      "name": "ABC News Live",
+      "country": "US",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/ABCNewsLive.us.webp",
+      "urls": [
+        "https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Only configured source is HEVC-only and every deployed Chrome test reports incompatible codecs; no compatible fallback.",
+    "archived_at": "2026-12-12T17:35:17.908639+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:02.359Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T16:49:15.111Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:03:12.703Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:13:47.893Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:17:31.221Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:19:45.778Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:23:56.083Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:26:54.849Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:28:56.977Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:32:52.294Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      }
+    ]
+  },
+  {
+    "previous_index": 37,
+    "entry": {
+      "id": "BloombergTV.us",
+      "name": "Bloomberg TV",
+      "country": "US",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/BloombergTV.us.webp",
+      "urls": [
+        "https://bloomberg.com/media-manifest/streams/us.m3u8",
+        "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Both configured manifests and sampled segments respond on a direct HTTP check, but the deployed player repeatedly reports manifest load errors and has not produced a frame.",
+    "archived_at": "2026-12-12T17:35:17.908672+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:02.356Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:49:14.707Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:03:19.126Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:13:47.916Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:19:55.492Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:24:02.516Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:26:56.484Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:29:03.400Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:32:52.314Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:34:01.967Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 43,
+    "entry": {
+      "id": "Eurosport1.fr",
+      "name": "Eurosport 1",
+      "country": "FR",
+      "cats": [
+        "sports"
+      ],
+      "logo": "assets/channel-logos/Eurosport1.fr.webp",
+      "urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Repeated browser tests reached a fragment parsing or incompatible codec error without a frame, including a sequential check.",
+    "archived_at": "2026-12-12T17:35:17.908686+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:39:10.344Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:49:36.053Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:03:47.979Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: fragParsingError"
+      },
+      {
+        "at": "2026-12-12T17:14:09.575Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      },
+      {
+        "at": "2026-12-12T17:20:12.115Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:24:16.538Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      },
+      {
+        "at": "2026-12-12T17:27:08.869Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:29:11.020Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      },
+      {
+        "at": "2026-12-12T17:33:12.313Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:34:24.802Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      }
+    ]
+  },
+  {
+    "previous_index": 118,
+    "entry": {
+      "id": "AVAMedia.iq",
+      "name": "AVA Media",
+      "country": "IQ",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/AVAMedia.iq.webp",
+      "urls": [
+        "https://ava002.xyz/upload/images/1080.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Repeated browser tests did not produce a frame. Sequential check reached a fragment parsing error, and independent segment reads timed out. No configured fallback.",
+    "archived_at": "2026-12-12T17:35:17.908703+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:26.353Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:52:46.590Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:05:24.514Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:15:23.656Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:21:08.304Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:24:57.053Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:27:18.185Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:29:26.746Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      },
+      {
+        "at": "2026-12-12T17:33:12.333Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:34:47.632Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: fragParsingError"
+      }
+    ]
+  },
+  {
+    "previous_index": 130,
+    "entry": {
+      "id": "Channel8.iq",
+      "name": "Channel8",
+      "country": "IQ",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/Channel8.iq.webp",
+      "urls": [
+        "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
+      ],
+      "quality": "720p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The deployed player repeatedly errors on fragment load and has not produced a frame, despite independently reachable sample media; no configured fallback.",
+    "archived_at": "2026-12-12T17:35:17.908716+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:34.368Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T16:53:44.508Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:05:36.253Z",
+        "result": "timeout",
+        "detail": "HLS networkError: levelLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:15:23.654Z",
+        "result": "timeout",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:20:57.372Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:25:18.789Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:27:27.409Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:29:41.234Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      },
+      {
+        "at": "2026-12-12T17:33:32.349Z",
+        "result": "timeout",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:34:56.052Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: fragLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 190,
+    "entry": {
+      "id": "LoveNature.ca",
+      "name": "Love Nature",
+      "country": "CA",
+      "cats": [
+        "documentary"
+      ],
+      "logo": "assets/channel-logos/LoveNature.ca.webp",
+      "urls": [
+        "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Only configured source is HEVC-only and every deployed Chrome test reports incompatible codecs; no compatible fallback.",
+    "archived_at": "2026-12-12T17:35:17.908730+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:43:51.224Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T16:56:26.878Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:00:58.761Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:15:40.283Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:17:51.303Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:21:44.969Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:27:44.765Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:30:07.558Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      },
+      {
+        "at": "2026-12-12T17:33:20.060Z",
+        "result": "all_sources_failed",
+        "detail": "HLS mediaError: manifestIncompatibleCodecsError"
+      }
+    ]
+  },
+  {
+    "previous_index": 234,
+    "entry": {
+      "id": "OTV.lb",
+      "name": "OTV",
+      "country": "LB",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/OTV.lb.webp",
+      "urls": [
+        "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "72huEyk7YCE",
+      "region": "ar",
+      "ytc": "UCJu-0vnWt0wFMQuLsjzwjRQ"
+    },
+    "reason": "Configured direct manifest lacks cross-origin permission for the site; official YouTube Streams tab shows no current live broadcast, so the configured video ID could not serve as a verified live fallback.",
+    "archived_at": "2026-12-12T17:35:17.908746+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:45:31.062Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:57:27.101Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:59.623Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:16:11.906Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:22:02.602Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:28:00.405Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:30:40.604Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:33:23.711Z",
+        "result": "youtube_unverified",
+        "detail": null
+      },
+      {
+        "at": "2026-12-12T17:33:46.000994+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCJu-0vnWt0wFMQuLsjzwjRQ/streams"
+      }
+    ]
   }
 ]
