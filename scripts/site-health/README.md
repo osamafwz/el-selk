@@ -30,6 +30,12 @@ resumes where it stopped. A line named `__DONE__` means the pass is complete.
 The whole site is ~310 channels and a full pass takes roughly 90 minutes of
 continuous browser time, so it normally spans several sessions.
 
+Run it one page at a time. Three browser pages in parallel produced false negatives on
+the deployed site: Al Jazeera and Al Hadath both read "no picture" while three pages were
+playing, and both played at 1920x1080 when re-run alone. The machine has one CPU and the
+video decoder is software, so parallel pages starve each other. Sequential, a pass runs
+about 8 seconds a channel.
+
 ## Removing a channel
 
 Follow the convention already in the repo:
@@ -56,6 +62,12 @@ for a channel id). They cannot be verified from a server: the embed only works i
 real browser. For the Egyptian set, check the official channel's live page
 (`https://www.youtube.com/channel/<id>/live`) and only add a card while that channel
 is actually broadcasting.
+
+Verifying an embed from a plain headless browser does not work, and its failure is not
+evidence the channel is off air: loading the embed directly returns YouTube "Error 153
+player configuration error", and loading it with the site as referrer returns "Sign in
+to confirm you're not a bot". Do not remove a YouTube-only card on either reading. Use
+the cloud browser on the user's own signed-in profile, where that wall does not appear.
 
 ## Coordination
 
