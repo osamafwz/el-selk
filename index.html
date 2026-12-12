@@ -171,7 +171,7 @@ function showNoStream(c){
     el.style.cssText = "position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#0b0f0a;color:#f3ecda;text-align:center;padding:24px;z-index:6";
     scr.appendChild(el);
   }
-  el.innerHTML = '<b style="font-size:1.15rem">' + c.name + '</b><span style="color:#b9c0a6;font-size:.9rem;line-height:1.7">مفيش بث مباشر للقناة دي دلوقتي.<br>الموقع بيحدّث البثوث تلقائيًا كل ساعة.</span>';
+  el.innerHTML = '<b style="font-size:1.15rem">' + c.name + '</b><span style="color:#b9c0a6;font-size:.9rem;line-height:1.7">مفيش بث شغال للقناة دي دلوقتي.<br>الموقع بيحدّث البثوث تلقائيًا كل ساعة.</span>';
   el.hidden = false;
 }
 function hideNoStream(){
@@ -347,8 +347,8 @@ function nextSource(){
     if (current.yt && !ytMode) { showYoutube(current); return; }
     // كل المصادر اتجربت: نستنى شوية ونعيد من الأول — من غير ما نسيب القناة أبداً
     srcIdx = 0;
-    toast(DEBUG && lastErr ? lastErr + " — بنحاول تاني…" : "كل مصادر القناة واقعة دلوقتي — بنحاول تاني…");
-    setTimeout(() => { if (current) loadSource(current.urls[0]); }, 5000);
+    showNoStream(current);
+    toast("مفيش بث شغال للقناة دي دلوقتي");
   }
 }
 
