@@ -1,0 +1,452 @@
+{
+  "EuronewsEnglish.fr": {
+    "url": "https://i.imgur.com/8t9mdg9.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "EuronewsEnglish.fr",
+    "size": [
+      1000,
+      118
+    ],
+    "asset": "assets/channel-logos/EuronewsEnglish.fr.png"
+  },
+  "EuronewsArabic.fr": {
+    "url": "https://yt3.googleusercontent.com/C57NatIBc4UFa-uCKWzyyV3qbGm5LHLX1W7yjgKWJCTA0bWn7y3acEAM9Zzcjcy2rvn_-RsSqg=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCqr_xxiCUdqkDS1e4IIb0KA",
+    "mark": "euronews (عــربي)",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/EuronewsArabic.fr.png"
+  },
+  "AlSouriyaTV.sy": {
+    "url": "https://i.imgur.com/8FILgXT.jpeg",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlSouriyaTV.sy",
+    "size": [
+      1922,
+      1607
+    ],
+    "asset": "assets/channel-logos/AlSouriyaTV.sy.png"
+  },
+  "AlabbassiaTV.iq": {
+    "url": "https://gitlab.com/alabbassia-tv/alabbassia-tv-source/-/raw/main/Logo_PNG.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlabbassiaTV.iq",
+    "size": [
+      2246,
+      3624
+    ],
+    "asset": "assets/channel-logos/AlabbassiaTV.iq.png"
+  },
+  "RotanaMusic.sa": {
+    "url": "https://i.imgur.com/2zFQbQi.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "RotanaMusic.sa",
+    "size": [
+      216,
+      245
+    ],
+    "asset": "assets/channel-logos/RotanaMusic.sa.png"
+  },
+  "add358": {
+    "url": "https://i.imgur.com/bM4VZDH.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "HalaLondon.uk",
+    "size": [
+      505,
+      428
+    ],
+    "asset": "assets/channel-logos/add358.png"
+  },
+  "add359": {
+    "url": "https://i.imgur.com/68llVTZ.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "PalestineMubasher.ps",
+    "size": [
+      362,
+      146
+    ],
+    "asset": "assets/channel-logos/add359.png"
+  },
+  "add360": {
+    "url": "https://i.imgur.com/kpuO8m7.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlkarmaTVYouthEnglish.us",
+    "size": [
+      512,
+      413
+    ],
+    "asset": "assets/channel-logos/add360.png"
+  },
+  "yt_AlResala": {
+    "url": "https://yt3.googleusercontent.com/8CjWHhEhC8MxlmOfFvTBCTw9ptS8ff3wCJ7MP9rE7GynyoIFbGlPiJut8gISRKiE5D_69Z-V-Q=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCtFKCoLm69Wj0RJdYHpsvyA",
+    "mark": "Alresalah",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlResala.png"
+  },
+  "yt_AlJadeed": {
+    "url": "https://i.imgur.com/CfxR8o3.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlJadeed.lb",
+    "size": [
+      399,
+      153
+    ],
+    "asset": "assets/channel-logos/yt_AlJadeed.png"
+  },
+  "yt_2MTV": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_nKZvrxtWC4_WWYqcqixct_s6LWJlBMvTHUpBFSjCUAIxc=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UClozwh5URilIQpDFeXch8qw",
+    "mark": "2MTV",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_2MTV.png"
+  },
+  "yt_AlkarmaTV": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_mIhFOX9nZmAJ-ARqg7YwX7t87-K_C0fyKG9uJulVd66lg=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UC5Wg4iRzxClhF0hotby9owg",
+    "mark": "Alkarma TV قناة الكرمة",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlkarmaTV.png"
+  },
+  "yt_AlMamlakaTV": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_k2Q10aeHs5-DCmdpJghKWzPdB0iqLpM00pUcvt2KKijFc=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UC0jiFAzTgl17k7awGbuoYew",
+    "mark": "AlMamlaka TV - قناة المملكة",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlMamlakaTV.png"
+  },
+  "yt_AlSumaria": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_mRX5sm3kdTHqbpslJQ57rtJK1p_j40FN7IqWAHl5AdchY=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCWhdSvXarykqCL4fqS3rm1Q",
+    "mark": "Alsumaria السومرية",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlSumaria.png"
+  },
+  "yt_AlForat": {
+    "url": "https://i.imgur.com/f6PQzKd.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlForatTV.iq",
+    "size": [
+      102,
+      99
+    ],
+    "asset": "assets/channel-logos/yt_AlForat.png"
+  },
+  "yt_AlMajdTV": {
+    "url": "https://yt3.googleusercontent.com/2bYb7mRi40Z3K4KYeEArobk8dMUvo6mGtSHqllK8EuieNk6rLHB6ITY5KJyFawQwMc0nDbr2hg=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCwrOzs_R_1zmb5HZr3DDilg",
+    "mark": "شبكة المجد",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlMajdTV.png"
+  },
+  "yt_AlRahmaTV": {
+    "url": "https://i.imgur.com/bK9LWJp.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlRahma.eg",
+    "size": [
+      130,
+      98
+    ],
+    "asset": "assets/channel-logos/yt_AlRahmaTV.png"
+  },
+  "yt_SaudiQuranTV": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_mesiGG76gww2WnpFVUFbMz-s2d4IjJJVhDqJuCVscqKLY=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCos52azQNBgW63_9uDJoPDA",
+    "mark": "The official channel of KSA Qur’an TV ",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_SaudiQuranTV.png"
+  },
+  "yt_SunnahTV": {
+    "url": "https://yt3.googleusercontent.com/ytc/AIdro_mQEOSPf6okcuPezKOKSfhc6kKQxF1q57i2SsTOazhCg2s=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw",
+    "mark": "قناة السنة النبوية",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_SunnahTV.png"
+  },
+  "yt_MajidTV": {
+    "url": "https://i.imgur.com/TzOKMMy.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "Majid.ae",
+    "size": [
+      160,
+      72
+    ],
+    "asset": "assets/channel-logos/yt_MajidTV.png"
+  },
+  "yt_ToyorAlJanah": {
+    "url": "https://i.imgur.com/5j8z6cc.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "ToyorAlJannah.jo",
+    "size": [
+      175,
+      194
+    ],
+    "asset": "assets/channel-logos/yt_ToyorAlJanah.png"
+  },
+  "yt_MBC2": {
+    "url": "https://yt3.googleusercontent.com/vOxqbOTLdD37k-DHL8NVb7ghJQW8FBvLCYarwtQtYJWXzSRfIG6Y9w0ab_RowUQAv6zKsAQ3=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCC22GST1xmjAYNs8D_n6Vyw",
+    "mark": "MBC2",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_MBC2.png"
+  },
+  "yt_MBCAction": {
+    "url": "https://yt3.googleusercontent.com/QxKr4W3rhAp6Yk8YYWF_9OapGM5GuucEHrBazKXsGTngBJh-iFeVi02YrqvmIOj7r6IoovFqr6s=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCNYIXeDQovRVy0TlmSta2Ow",
+    "mark": "MBC Action ",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_MBCAction.png"
+  },
+  "yt_SamaDubai": {
+    "url": "https://yt3.googleusercontent.com/u2XIh2emhN7IA5RYiXBQjzwtcdfySwlNzld1BblZZF6gOBI9HLnLMeimoRmR-fy-L6TkdBFl2Q=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCpTncbkcIjS0v51sJz2jhsg",
+    "mark": "سما دبي - Sama Dubai",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_SamaDubai.png"
+  },
+  "yt_NoorDubai": {
+    "url": "https://yt3.googleusercontent.com/AZoFg0KnGF4NeMfdHcr6bmoG-FSdqPhFhbUTqdRMFXvlUKma2nibNSDir9iKGpAiZUSm_ShtTwU=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCFk_TvqG1qQ72fl4mDI23Lw",
+    "mark": "Noor Dubai I نور دبي",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_NoorDubai.png"
+  },
+  "yt_FujairahTV": {
+    "url": "https://yt3.googleusercontent.com/sMLn8Js8cf3QdvXhKn6CX0PHzjgQZ8oyvvJHTWsMYsjAswhflUlg410TDbHmV4gYAWtYRf7D7Q=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCZ0l1Mo8gvMNp8vUlKfALoQ",
+    "mark": "Fujairah TV - تلفزيون الفجيرة",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_FujairahTV.png"
+  },
+  "yt_QatarTV": {
+    "url": "https://yt3.googleusercontent.com/pcLGQIWlrO000zyC8SEZzOmm3iZmDAmMQSNRTG28toSt9p-QX88NuiEc4GCmfXk8EwH3twcb=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UC2EJXBsWR_5BTCy6R4kIO3A",
+    "mark": "Qatar Television تلفزيون قطر",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_QatarTV.png"
+  },
+  "yt_RoyaTV": {
+    "url": "https://yt3.googleusercontent.com/ptAWluIL73h7JS1bfOGteb103Ykx0FtSXxshEVm9sXq5MYzueUbzHSiK9y3u1UAdCbjjqCuMzA=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UC_0F7pdI2lfiEGF0Lpa269Q",
+    "mark": "Roya TV",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_RoyaTV.png"
+  },
+  "yt_LBCI": {
+    "url": "https://yt3.googleusercontent.com/k2tv8y3v1NuKoQdP2_Jhhc0HUHv78WE0S0pcYj8nrYmGGhD1B1F3_8g7NTa-pQSLw1VnRsC2=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCpE6gpKewomi17XDyPfpFjA",
+    "mark": "LBCI Lebanon",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_LBCI.png"
+  },
+  "yt_OTVLebanon": {
+    "url": "https://yt3.googleusercontent.com/yuWLOZBjb7LdGt7iMHGLuFK7I2U0qz6PD--AuFWQwau0dwk_1Co2X4xiH10X6XeeNh3VpKay=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCJu-0vnWt0wFMQuLsjzwjRQ",
+    "mark": "OTV Lebanon",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_OTVLebanon.png"
+  },
+  "yt_NBNLebanon": {
+    "url": "https://yt3.googleusercontent.com/b2wiFPyCQEKB-MYjZ_3bFAtWUbFmnF8rRjbHooHPJFgHyCAAr8ygLOkIBN3nXTzgGnhA1BjBCA=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCBWLHGMK10ebd2jndWUnHdw",
+    "mark": "nbn lebanon",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_NBNLebanon.png"
+  },
+  "yt_NessmaTV": {
+    "url": "https://i.imgur.com/66CJtdz.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "NessmaElJadida.tn",
+    "size": [
+      221,
+      327
+    ],
+    "asset": "assets/channel-logos/yt_NessmaTV.png"
+  },
+  "yt_ElhiwarEttounsi": {
+    "url": "https://i.imgur.com/qYG1qLO.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "ElhiwarEttounsiTV.tn",
+    "size": [
+      512,
+      216
+    ],
+    "asset": "assets/channel-logos/yt_ElhiwarEttounsi.png"
+  },
+  "yt_EnnaharTV": {
+    "url": "https://yt3.googleusercontent.com/lh2mAyVE-vX8_h3w3QscmplNL9z_P8ZNS6EYh54nU3LNCEvrEqsoArQSDBJdBqn1kQfDgwPqUA=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UC57OCoLoU6zAtBdJOmwg2vA",
+    "mark": "EnnaharTv",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_EnnaharTV.png"
+  },
+  "yt_EchoroukNews": {
+    "url": "https://yt3.googleusercontent.com/Mk0cEtcFqQdY4o84_oZ3rXX6cGlk2fr2uv4ZgGLR7RCnjnI_nL1KtQ2baMfnOoOgOOqIvanvTw=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCI1x-9TX2eCgrBzZGJLeyNQ",
+    "mark": "Echorouk News",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_EchoroukNews.png"
+  },
+  "yt_SNRTNews": {
+    "url": "https://yt3.googleusercontent.com/C1HZ8sx0CW7GEtEQ-rhiJuR-5LFvGPNG4p3NYBs42YQdsSvuUPmNZFRmjBqLQ85wG-cmY1_Ee1o=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCvtQeUIfmelyvCDMbEPw9vw",
+    "mark": "SNRTnews",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_SNRTNews.png"
+  },
+  "yt_Arryadia": {
+    "url": "https://i.imgur.com/XjzK3gZ.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "Arryadia.ma",
+    "size": [
+      408,
+      512
+    ],
+    "asset": "assets/channel-logos/yt_Arryadia.png"
+  },
+  "yt_AlhurraIraq": {
+    "url": "https://yt3.googleusercontent.com/dPJNe1kih2nfGaWkjaNULg0XfMkc9qHr9Jh0aJuedD-KXpjSiNsFKqiNorv3ni2ZWjLbpHU=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCTkMv4UVWC7bpnO1edsrB9A",
+    "mark": "Alhurra Iraq - الحرة عراق",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlhurraIraq.png"
+  },
+  "yt_AlNaharNoor": {
+    "url": "https://yt3.googleusercontent.com/aPMsvu_GiWQuQ4f7pwZYSMyBusJK3tpaOl4gheYPCarUAkqzpgma5mfqfLqMc4cS4Pb6YGxaDQ=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCoHGdpICccZGR6qK7KyMoFw",
+    "mark": "Al Nahar Noor",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlNaharNoor.png"
+  },
+  "yt_AlAssemaTV": {
+    "url": "https://i.imgur.com/pInV6jp.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "AlassemaTV.eg",
+    "size": [
+      132,
+      99
+    ],
+    "asset": "assets/channel-logos/yt_AlAssemaTV.png"
+  },
+  "yt_AlGhadAlMushriq": {
+    "url": "https://yt3.googleusercontent.com/m5aApIyfQrgqkmWRhO8znS4pD90A6qopE7pjG61YpCys2ygG4rh0DjQc8CMvyHGHYURQ9Gto-g=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCsCfuMnReJHhsfIaHxvbr7w",
+    "mark": "قناة الغد المشرق",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlGhadAlMushriq.png"
+  },
+  "yt_CBCSofra": {
+    "url": "https://yt3.googleusercontent.com/Zui7ufROq1c5manT9nyQTYYybDBg4KUAH5q9biN4Q3En0u86yPzD3hrF-w8aInvxM9vm4U0a_Vo=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCCdCsHQRURiTXwDwwW6fx0w",
+    "mark": "cbc Sofra",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_CBCSofra.png"
+  },
+  "yt_RotanaCinema": {
+    "url": "https://i.imgur.com/pGgp38I.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "RotanaCinemaKSA.sa",
+    "size": [
+      219,
+      253
+    ],
+    "asset": "assets/channel-logos/yt_RotanaCinema.png"
+  },
+  "yt_ZeeAlwan": {
+    "url": "https://i.imgur.com/OLuCox7.png",
+    "src": "https://iptv-org.github.io/api/logos.json",
+    "mark": "ZeeAlwan.ae",
+    "size": [
+      512,
+      242
+    ],
+    "asset": "assets/channel-logos/yt_ZeeAlwan.png"
+  },
+  "yt_AlghadAlArabi": {
+    "url": "https://yt3.googleusercontent.com/APZoy6Df0krnDFUirRPohH62PwNOs8xU_hjlDHdYZvsYQqdpWZc9857mjUYkClHFH2MWXWwv=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCH4UNKBHSNwstan99YDoCVg",
+    "mark": "Alghad TV - قناة الغد",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/yt_AlghadAlArabi.png"
+  }
+}
