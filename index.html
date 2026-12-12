@@ -77,6 +77,12 @@ main{max-width:1200px;margin:0 auto;padding:0 16px;width:100%;flex:1 1 auto;min-
 .maintabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .grid{flex:1 1 auto;min-height:0;display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .grid::-webkit-scrollbar{display:none}
+.shelf{position:relative;flex:1 1 auto;min-height:0;display:flex}
+.shelf-nav{display:none}
+@media(min-width:641px){.shelf-nav{display:flex;align-items:center;justify-content:center;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(46,59,45,.88);color:var(--txt);font-family:inherit;font-size:1.45rem;line-height:1;padding-bottom:5px;cursor:pointer;z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.shelf-nav.fwd{left:8px}
+.shelf-nav.back{right:8px}
+.shelf-nav[disabled]{opacity:.3;cursor:default}}
 .card{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start;scroll-snap-align:start;flex:0 0 min(62%,340px);height:100%;min-height:0;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-2px);border-color:var(--acc)}
 .card.playing{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
@@ -143,7 +149,11 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
 </div>
 <div class="scrollarea">
 <main>
+  <div class="shelf">
   <div class="grid" id="grid"></div>
+  <button class="shelf-nav back" id="navback" aria-label="السابق" title="السابق">›</button>
+  <button class="shelf-nav fwd" id="navfwd" aria-label="التالي" title="التالي">‹</button>
+  </div>
   <div class="empty" id="empty" hidden>مفيش قناة بالاسم ده — جرّب اسم تاني.</div>
 </main>
 <footer>
@@ -333,6 +343,7 @@ function renderGrid(){
   });
   grid.scrollLeft = resetShelf ? 0 : keep;
   resetShelf = false;
+  updateNav();
 }
 
 function updateFavBtn(){
@@ -485,6 +496,13 @@ document.getElementById("favbtn").onclick = () => {
 };
 document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim(); resetShelf = true; renderGrid(); });
 grid.addEventListener("wheel", e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { grid.scrollLeft -= e.deltaY; e.preventDefault(); } }, { passive: false });
+const navBack = document.getElementById("navback"), navFwd = document.getElementById("navfwd");
+function navStep(){ const c = grid.querySelector(".card"); return c ? c.getBoundingClientRect().width + 12 : 240; }
+function updateNav(){ const max = -(grid.scrollWidth - grid.clientWidth); navBack.disabled = grid.scrollLeft >= -1; navFwd.disabled = grid.scrollLeft <= max + 1; }
+navFwd.onclick = () => grid.scrollBy({ left: -navStep(), behavior: "smooth" });
+navBack.onclick = () => grid.scrollBy({ left: navStep(), behavior: "smooth" });
+grid.addEventListener("scroll", updateNav, { passive: true });
+window.addEventListener("resize", updateNav);
 
 renderMainTabs(); renderCats(); renderGrid(); updateMuteBtn();
 const first = CHANNELS.find(c => c.id === last) || CHANNELS.find(c => c.name === "Al Jazeera") || CHANNELS[0];
