@@ -24,7 +24,8 @@ header{background:rgba(46,59,45,.92);backdrop-filter:blur(8px);border-bottom:1px
 .logo h1 span{color:var(--acc)}
 .logo small{display:block;font-size:.72rem;color:var(--muted);font-weight:400;margin-top:2px}
 .search{margin-inline-start:auto;display:flex;gap:8px;align-items:center;flex:1;max-width:420px;min-width:200px}
-.search input{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:10px 16px;font-family:inherit;font-size:.95rem;outline:none}
+.search input{flex:1;background:#f3ecda;border:1px solid var(--line);border-radius:999px;color:#2e3b2d;padding:10px 16px;font-family:inherit;font-size:.95rem;outline:none}
+.search input::placeholder{color:#7f886b}
 .search input:focus{border-color:var(--acc)}
 .count{font-size:.8rem;color:var(--muted);white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:16px}
@@ -60,17 +61,17 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .nowbar h2{font-size:1.15rem;font-weight:900}
 .nowbar .meta{color:var(--muted);font-size:.85rem}
 .nowbar .sp{flex:1}
-.nowbar button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:700;cursor:pointer}
+.nowbar button{background:#f3ecda;border:1px solid #f3ecda;color:#2e3b2d;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:700;cursor:pointer}
 .nowbar button.on{background:var(--acc);border-color:var(--acc)}
 .cats{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;scrollbar-width:none}
 .cats::-webkit-scrollbar{display:none}
-.cats button{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:8px 18px;font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
+.cats button{flex:0 0 auto;background:#f3ecda;border:1px solid #f3ecda;color:#2e3b2d;border-radius:999px;padding:8px 18px;font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
 .cats button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .maintabs{display:flex;gap:10px;padding:16px 2px 4px}
-.maintabs button{flex:1;background:var(--panel2);border:2px solid var(--line);color:var(--txt);border-radius:14px;padding:12px 10px;font-family:inherit;font-weight:900;font-size:1.05rem;cursor:pointer}
+.maintabs button{flex:1;background:var(--line);border:2px solid var(--line);color:#2e3b2d;border-radius:14px;padding:12px 10px;font-family:inherit;font-weight:900;font-size:1.05rem;cursor:pointer}
 .maintabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start}
+.card{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;position:relative;text-align:start}
 .card:hover{transform:translateY(-2px);border-color:var(--acc)}
 .card.playing{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
 .card .thumb{height:86px;display:flex;align-items:center;justify-content:center;background:#fff;padding:10px}
@@ -82,7 +83,7 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .card .star{position:absolute;top:8px;inset-inline-end:8px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);border:0;color:#fff;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .card .star.fav{color:var(--acc2)}
 .empty{padding:40px 10px;text-align:center;color:var(--muted)}
-footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);font-size:.82rem;line-height:1.9;border-top:1px solid var(--line);margin-top:10px}
+footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-size:.82rem;line-height:1.9;background:var(--line);border-radius:14px;margin-top:10px}
 @media(max-width:640px){.logo h1{font-size:1.2rem}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}.card .thumb{height:70px}}
 </style>
 </head>
