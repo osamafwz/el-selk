@@ -118,7 +118,7 @@ function showYoutube(c){
   video.pause(); video.hidden = true; bigplay.hidden = true;
   document.querySelector(".player-wrap").classList.add("yt-mode");
   document.getElementById("mutebtn").style.display = "none";
-  ytFrame.src = "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt) + "&autoplay=1&mute=1&rel=0&playsinline=1";
+  ytFrame.src = "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt) + "&autoplay=1&mute=1&rel=0&playsinline=1&_t=" + Date.now();
   ytFrame.hidden = false;
   toast("بث يوتيوب الرسمي — مفيش بث ستريم عام للقناة دي");
 }
