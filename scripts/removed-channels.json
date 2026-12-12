@@ -4479,5 +4479,61 @@
     "detail": "did not play on the live site (no picture)"
    }
   ]
+ },
+ {
+  "previous_index": 3,
+  "entry": {
+   "id": "AlNahar.eg",
+   "name": "Al Nahar TV",
+   "country": "EG",
+   "cats": [
+    "general"
+   ],
+   "logo": "assets/channel-logos/AlNahar.eg.webp",
+   "urls": [
+    "https://fl1002.bozztv.com/ga-alnahar/tracks-v1a1/mono.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "ar",
+   "ytc": "UCtpL6HyBK-z16GbJguHf3JQ"
+  },
+  "reason": "Its only direct stream produced no picture on the live site, and its official YouTube channel was not broadcasting when checked. Removed so no card offers nothing.",
+  "archived_at": "2026-12-12T21:12:20.154473+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T21:12:20.154473+00:00",
+    "result": "no_picture_live_site",
+    "detail": "direct stream 0x0; youtube channel not live"
+   }
+  ]
+ },
+ {
+  "previous_index": 3,
+  "entry": {
+   "id": "AlNahar.eg",
+   "name": "Al Nahar TV",
+   "country": "EG",
+   "cats": [
+    "general"
+   ],
+   "logo": "assets/channel-logos/AlNahar.eg.webp",
+   "urls": [
+    "https://fl1002.bozztv.com/ga-alnahar/tracks-v1a1/mono.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "ar",
+   "ytc": "UCtpL6HyBK-z16GbJguHf3JQ"
+  },
+  "reason": "Its only direct stream produced no picture on the live site, and its official YouTube channel was not broadcasting when checked. Removed so no card offers nothing.",
+  "archived_at": "2026-12-12T21:12:23.764884+00:00",
+  "attempts": [
+   {
+    "at": "2026-12-12T21:12:23.764884+00:00",
+    "result": "no_picture_live_site",
+    "detail": "direct stream 0x0; youtube channel not live"
+   }
+  ]
  }
 ]
