@@ -187,7 +187,7 @@ function showYoutube(c){
   document.querySelector(".player-wrap").classList.add("yt-mode");
   document.getElementById("mutebtn").style.display = "none";
   var ytBase = /^[A-Za-z0-9_-]{11}$/.test(c.yt) ? "https://www.youtube.com/embed/" + c.yt : "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt);
-  ytFrame.src = ytBase + "?autoplay=1&mute=0&rel=0&playsinline=1&_t=" + Date.now();
+  ytFrame.src = ytBase + (ytBase.indexOf("?") >= 0 ? "&" : "?") + "autoplay=1&mute=0&rel=0&playsinline=1&_t=" + Date.now();
   ytFrame.hidden = false;
 }
 function showNoStream(c){
