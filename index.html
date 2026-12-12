@@ -29,9 +29,9 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .player-wrap{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
 .pinned-top{position:sticky;top:0;z-index:60;background:var(--bg);box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .player-block{max-width:1200px;margin:0 auto;padding:8px 16px 10px}
-.tv-main{position:relative;aspect-ratio:1197/561}
+.tv-main{position:relative;aspect-ratio:668/354}
 .tv-main .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.tv-main .screen{position:absolute;left:16.8%;top:9.4%;width:66.4%;height:80.2%;background:#000;overflow:hidden}
+.tv-main .screen{position:absolute;left:10.2%;top:5.4%;width:78.3%;height:83.9%;background:#000;overflow:hidden}
 .tv-wrap:fullscreen{background:#000;border:0;border-radius:0}
 .tv-wrap:fullscreen .tv-bg{display:none}
 .tv-wrap:fullscreen .tv-main{position:absolute;inset:0}
@@ -327,11 +327,16 @@ function nextSource(){
 function tryPlay(){
   updateMuteBtn();
   const p = video.play();
-  if (p && p.catch) p.catch(() => {
-    // المتصفح بيمنع التشغيل بالصوت قبل أي ضغطة من المستخدم (أول تحميل بس) — نشغّل مكتوم مؤقتاً لحد ما يدوس
-    video.muted = true; updateMuteBtn();
-    const p2 = video.play();
-    if (p2 && p2.catch) p2.catch(() => { bigplay.hidden = false; });
+  if (p && p.catch) p.catch((err) => {
+    if (err && err.name === "NotAllowedError") {
+      // المتصفح بيمنع التشغيل بالصوت قبل أي ضغطة من المستخدم (أول تحميل بس) — نشغّل مكتوم مؤقتاً لحد ما يدوس
+      video.muted = true; updateMuteBtn();
+      const p2 = video.play();
+      if (p2 && p2.catch) p2.catch(() => { bigplay.hidden = false; });
+    } else {
+      // الرفض مش من الصوت (مصدر واقع مثلاً) — الصوت يفضل شغال والزرار ميتقلبش لمكتوم
+      bigplay.hidden = false;
+    }
   });
 }
 bigplay.onclick = () => { bigplay.hidden = true; video.muted = false; updateMuteBtn(); video.play(); };
