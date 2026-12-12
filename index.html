@@ -108,7 +108,7 @@ const emptyEl = document.getElementById("empty");
 const countEl = document.getElementById("count");
 const bigplay = document.getElementById("bigplay");
 let hls = null, current = null, cat = "all", q = "";
-let srcIdx = 0, autoChain = 0, toastT = null;
+let srcIdx = 0, toastT = null;
 let favs = JSON.parse(localStorage.getItem("dish-favs") || "[]");
 let last = localStorage.getItem("dish-last") || "";
 
@@ -173,7 +173,7 @@ function toast(msg){
 }
 
 function play(c, idx){
-  current = c; srcIdx = idx || 0; autoChain = 0;
+  current = c; srcIdx = idx || 0;
   localStorage.setItem("dish-last", c.id);
   document.getElementById("nowname").textContent = c.name;
   document.getElementById("nowmeta").textContent = (c.cats.map(x=>CATL[x]||x).join(" • ")) + (c.quality ? " • " + c.quality : "") + (c.urls.length > 1 ? " • " + c.urls.length + " مصادر" : "");
@@ -206,22 +206,14 @@ function nextSource(){
   if (!current) return;
   if (srcIdx + 1 < current.urls.length) {
     srcIdx++;
-    toast("بنحاول مصدر تاني للقناة…");
+    toast("المصدر ده وقع — بنحاول مصدر تاني…");
     loadSource(current.urls[srcIdx]);
   } else {
-    advanceChannel();
+    // كل المصادر اتجربت: نستنى شوية ونعيد من الأول — من غير ما نسيب القناة أبداً
+    srcIdx = 0;
+    toast("كل مصادر القناة واقعة دلوقتي — بنحاول تاني…");
+    setTimeout(() => { if (current) loadSource(current.urls[0]); }, 5000);
   }
-}
-
-function advanceChannel(){
-  autoChain++;
-  const list = filtered();
-  if (!list.length || autoChain > 8) { toast("القنوات اللي هنا واقعة دلوقتي — جرّب بعد شوية"); return; }
-  const i = list.findIndex(x => current && x.id === current.id);
-  const next = list[(i + 1) % list.length];
-  if (!next || next.id === current.id) { toast("القناة دي واقعة دلوقتي — جرّب بعد شوية"); return; }
-  toast("القناة دي واقعة دلوقتي — شغلت لك " + next.name);
-  play(next, 0);
 }
 
 function tryPlay(){
@@ -231,7 +223,7 @@ function tryPlay(){
   else bigplay.hidden = true;
 }
 bigplay.onclick = () => { bigplay.hidden = true; video.play(); };
-video.addEventListener("playing", () => { bigplay.hidden = true; autoChain = 0; });
+video.addEventListener("playing", () => { bigplay.hidden = true; });
 document.getElementById("favbtn").onclick = () => {
   if (!current) return;
   favs = isFav(current.id) ? favs.filter(x=>x!==current.id) : [...favs, current.id];
