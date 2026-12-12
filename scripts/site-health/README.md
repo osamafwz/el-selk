@@ -17,6 +17,23 @@ still show no picture, and a channel that plays can fail the segment probe becau
 the first segment in the playlist has rolled off. Never remove a card on a
 server-side reading alone.
 
+## Hard rule: one page, sequential
+
+Never parallelise the sweep. Three browser pages at once produced false negatives:
+Al Jazeera and Al Hadath both read "no picture" with three pages running and both
+played 1920x1080 when re-run one page at a time. One page, one channel at a time.
+At about 8 seconds a channel, a full pass over ~310 channels takes 45-50 minutes,
+which is two sessions.
+
+## Egyptian add-back target list
+
+The `egyptAudience` list in `FEATURED` still names the Egyptian channels that are no
+longer in the catalog. It is the user's add-back checklist, and it is deliberately
+left in place: DMC, ON E, CBC, Al Hayat TV, Sada El Balad, Extra News, ERTU 1, TeN,
+Dream TV, Zamalek TV, Rotana Cinema Egypt, DMC Drama, CBC Drama, ON Drama, CBC Sofra,
+El Mehwar. Treat it as the target list when looking for fresh sources, and add a
+channel only while a source for it actually plays.
+
 ## The sweep
 
     node scripts/site-health/sweep_live.mjs
