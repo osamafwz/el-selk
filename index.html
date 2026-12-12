@@ -31,16 +31,12 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .tv-main{position:relative;aspect-ratio:1197/561}
 .tv-main .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .tv-main .screen{position:absolute;left:17.3%;top:10.3%;width:65.5%;height:78.8%;background:#000;overflow:hidden}
-.tv-stand-wrap{position:relative;overflow:hidden;aspect-ratio:1197/163}
-.tv-stand-wrap img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .tv-wrap:fullscreen{background:#000;border:0;border-radius:0}
 .tv-wrap:fullscreen .tv-bg{display:none}
-.tv-wrap:fullscreen .tv-stand-wrap{display:none}
 .tv-wrap:fullscreen .tv-main{position:absolute;inset:0}
 .tv-wrap:fullscreen .screen{left:0;top:0;width:100%;height:100%}
 .tv-wrap.theater{position:fixed;inset:0;z-index:999;border:0;border-radius:0;background:#000}
 .tv-wrap.theater .tv-bg{display:none}
-.tv-wrap.theater .tv-stand-wrap{display:none}
 .tv-wrap.theater .tv-main{position:absolute;inset:0}
 .tv-wrap.theater .screen{left:0;top:0;width:100%;height:100%}
 .theater-exit{display:none;position:absolute;top:12px;inset-inline-start:12px;z-index:5;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px;font-family:inherit;font-weight:700;cursor:pointer}
@@ -112,7 +108,6 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
         <button class="play-overlay" id="bigplay" hidden><span>▶</span></button>
       </div>
     </div>
-    <div class="tv-stand-wrap" id="tvstandwrap"><img src="assets/tv-stand.jpg" alt="" id="tvstand"></div>
     <button class="theater-exit" id="theaterexit">✕ تصغير الشاشة</button>
   </div>
   <div class="nowbar">
@@ -360,19 +355,6 @@ document.addEventListener("keydown", (e) => {
 document.addEventListener("fullscreenchange", () => {
   document.getElementById("fsbtn").textContent = document.fullscreenElement ? "⛶ تصغير الشاشة" : "⛶ ملء الشاشة";
 });
-const standwrap = document.getElementById("tvstandwrap");
-const standimg = document.getElementById("tvstand");
-function updateStand(){
-  const p = Math.min(1, Math.max(0, window.scrollY / 220));
-  if (p <= 0) { standwrap.style.height = ""; standwrap.style.opacity = ""; standimg.style.transform = ""; return; }
-  const full = document.getElementById("tvwrap").clientWidth * 163 / 1197;
-  standwrap.style.height = (full * (1 - p)) + "px";
-  standwrap.style.opacity = (1 - p);
-  standimg.style.transform = "translateY(" + (p * 30) + "px)";
-}
-window.addEventListener("scroll", updateStand, {passive:true});
-window.addEventListener("resize", updateStand);
-updateStand();
 document.getElementById("favbtn").onclick = () => {
   if (!current) return;
   favs = isFav(current.id) ? favs.filter(x=>x!==current.id) : [...favs, current.id];
