@@ -87,6 +87,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
     <h2 id="nowname">—</h2>
     <span class="meta" id="nowmeta"></span>
     <span class="sp"></span>
+    <button id="mutebtn">🔇 الصوت مكتوم</button>
     <button id="favbtn">☆ أضف للمفضلة</button>
   </div>
   <div class="cats" id="cats"></div>
@@ -108,7 +109,24 @@ const emptyEl = document.getElementById("empty");
 const countEl = document.getElementById("count");
 const bigplay = document.getElementById("bigplay");
 let hls = null, current = null, cat = "all", q = "";
-let srcIdx = 0, toastT = null;
+let srcIdx = 0, toastT = null, lastErr = "";
+const DEBUG = new URLSearchParams(location.search).has("debug");
+video.muted = localStorage.getItem("dish-muted") !== "0";
+function updateMuteBtn(){
+  const b = document.getElementById("mutebtn");
+  b.textContent = video.muted ? "🔇 الصوت مكتوم — دوس للتشغيل" : "🔊 الصوت شغال";
+}
+document.getElementById("mutebtn").onclick = () => {
+  video.muted = !video.muted;
+  localStorage.setItem("dish-muted", video.muted ? "1" : "0");
+  if (video.paused) video.play().catch(() => {});
+  updateMuteBtn();
+};
+function logErr(prefix, data){
+  console.error("[dish]", prefix, data);
+  lastErr = prefix + ": " + (data && (data.details || (data && data.message) || (data && data.code) || data));
+  if (DEBUG) toast(lastErr);
+}
 let favs = JSON.parse(localStorage.getItem("dish-favs") || "[]");
 let last = localStorage.getItem("dish-last") || "";
 
@@ -203,14 +221,14 @@ function loadSource(url){
       levelLoadPolicy: {default: {maxTimeToFirstByteMs: 10000, maxLoadTimeMs: 15000}}});
     hls.loadSource(url);
     hls.attachMedia(video);
-    hls.on(Hls.Events.ERROR, (e, data) => { if (data.fatal) nextSource(); });
+    hls.on(Hls.Events.ERROR, (e, data) => { logErr("HLS " + data.type, data); if (data.fatal) nextSource(); });
     hls.on(Hls.Events.MANIFEST_PARSED, () => tryPlay());
   } else if (typeof Hls === "undefined" && !hasNativeHls()) {
     loadHlsFallback(() => loadSource(url));
   } else if (hasNativeHls()) {
     video.src = url;
     video.addEventListener("loadedmetadata", tryPlay, {once:true});
-    video.addEventListener("error", () => nextSource(), {once:true});
+    video.addEventListener("error", () => { logErr("VIDEO", video.error); nextSource(); }, {once:true});
   } else {
     nextSource();
   }
@@ -220,18 +238,17 @@ function nextSource(){
   if (!current) return;
   if (srcIdx + 1 < current.urls.length) {
     srcIdx++;
-    toast("المصدر ده وقع — بنحاول مصدر تاني…");
+    toast(DEBUG && lastErr ? lastErr : "المصدر ده وقع — بنحاول مصدر تاني…");
     loadSource(current.urls[srcIdx]);
   } else {
     // كل المصادر اتجربت: نستنى شوية ونعيد من الأول — من غير ما نسيب القناة أبداً
     srcIdx = 0;
-    toast("كل مصادر القناة واقعة دلوقتي — بنحاول تاني…");
+    toast(DEBUG && lastErr ? lastErr + " — بنحاول تاني…" : "كل مصادر القناة واقعة دلوقتي — بنحاول تاني…");
     setTimeout(() => { if (current) loadSource(current.urls[0]); }, 5000);
   }
 }
 
 function tryPlay(){
-  video.muted = false;
   const p = video.play();
   if (p && p.catch) p.catch(() => { bigplay.hidden = false; });
   else bigplay.hidden = true;
@@ -245,7 +262,7 @@ document.getElementById("favbtn").onclick = () => {
 };
 document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim(); renderGrid(); });
 
-renderCats(); renderGrid();
+renderCats(); renderGrid(); updateMuteBtn();
 const first = CHANNELS.find(c => c.id === last) || CHANNELS.find(c => c.name === "Al Jazeera") || CHANNELS[0];
 if (first) play(first);
 </script>
