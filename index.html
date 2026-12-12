@@ -115,7 +115,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
     <h2 id="nowname">—</h2>
     <span class="meta" id="nowmeta"></span>
     <span class="sp"></span>
-    <button id="mutebtn">🔇 الصوت مكتوم</button>
+    <button id="mutebtn">🔊 الصوت شغال</button>
     <button id="fsbtn">⛶ ملء الشاشة</button>
     <button id="favbtn">☆ أضف للمفضلة</button>
   </div>
@@ -149,7 +149,7 @@ function showYoutube(c){
   video.pause(); video.hidden = true; bigplay.hidden = true;
   document.querySelector(".player-wrap").classList.add("yt-mode");
   document.getElementById("mutebtn").style.display = "none";
-  ytFrame.src = "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt) + "&autoplay=1&mute=1&rel=0&playsinline=1&_t=" + Date.now();
+  ytFrame.src = "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(c.yt) + "&autoplay=1&mute=0&rel=0&playsinline=1&_t=" + Date.now();
   ytFrame.hidden = false;
   toast("بث يوتيوب الرسمي — مفيش بث ستريم عام للقناة دي");
 }
@@ -169,14 +169,13 @@ let hls = null, current = null, cat = "all", q = "";
 let region = localStorage.getItem("dish-region") || "ar";
 let srcIdx = 0, toastT = null, lastErr = "";
 const DEBUG = new URLSearchParams(location.search).has("debug");
-video.muted = localStorage.getItem("dish-muted") !== "0";
+video.muted = false;
 function updateMuteBtn(){
   const b = document.getElementById("mutebtn");
   b.textContent = video.muted ? "🔇 الصوت مكتوم — دوس للتشغيل" : "🔊 الصوت شغال";
 }
 document.getElementById("mutebtn").onclick = () => {
   video.muted = !video.muted;
-  localStorage.setItem("dish-muted", video.muted ? "1" : "0");
   if (video.paused) video.play().catch(() => {});
   updateMuteBtn();
 };
@@ -266,6 +265,7 @@ function toast(msg){
 
 function play(c, idx){
   current = c; srcIdx = idx || 0;
+  video.muted = false; updateMuteBtn();
   localStorage.setItem("dish-last", c.id);
   document.getElementById("nowname").textContent = c.name;
   document.getElementById("nowmeta").textContent = (c.cats.map(x=>CATL[x]||x).join(" • ")) + (c.quality ? " • " + c.quality : "") + (c.urls.length > 1 ? " • " + c.urls.length + " مصادر" : "") + (c.urls.length === 0 && c.yt ? " • يوتيوب" : "");
@@ -325,13 +325,16 @@ function nextSource(){
 }
 
 function tryPlay(){
-  video.muted = localStorage.getItem("dish-muted") !== "0";
   updateMuteBtn();
   const p = video.play();
-  if (p && p.catch) p.catch(() => { bigplay.hidden = false; });
-  else bigplay.hidden = true;
+  if (p && p.catch) p.catch(() => {
+    // المتصفح بيمنع التشغيل بالصوت قبل أي ضغطة من المستخدم (أول تحميل بس) — نشغّل مكتوم مؤقتاً لحد ما يدوس
+    video.muted = true; updateMuteBtn();
+    const p2 = video.play();
+    if (p2 && p2.catch) p2.catch(() => { bigplay.hidden = false; });
+  });
 }
-bigplay.onclick = () => { bigplay.hidden = true; video.play(); };
+bigplay.onclick = () => { bigplay.hidden = true; video.muted = false; updateMuteBtn(); video.play(); };
 video.addEventListener("playing", () => { bigplay.hidden = true; });
 document.getElementById("fsbtn").onclick = () => {
   const w = document.getElementById("tvwrap");
