@@ -27,6 +27,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,14,19,.92);backdrop-f
 .count{font-size:.8rem;color:var(--muted);white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:16px}
 .player-wrap{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
+.sticky-player{position:sticky;top:0;z-index:60;background:var(--bg);padding:8px 0 10px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .tv-wrap{aspect-ratio:1197/724}
 .tv-wrap .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .tv-wrap .screen{position:absolute;left:17.3%;top:8%;width:65.5%;height:60.9%;background:#000;overflow:hidden}
@@ -90,6 +91,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
   </div>
 </header>
 <main>
+  <div class="sticky-player">
   <div class="player-wrap tv-wrap" id="tvwrap">
     <img class="tv-bg" src="assets/tv-frame.png" alt="">
     <div class="screen">
@@ -98,7 +100,6 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
       <button class="play-overlay" id="bigplay" hidden><span>▶</span></button>
     </div>
   </div>
-  <div class="toast" id="toast"></div>
   <div class="nowbar">
     <span class="live"><i></i> مباشر</span>
     <h2 id="nowname">—</h2>
@@ -108,6 +109,8 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
     <button id="fsbtn">⛶ ملء الشاشة</button>
     <button id="favbtn">☆ أضف للمفضلة</button>
   </div>
+  </div>
+  <div class="toast" id="toast"></div>
   <div class="maintabs" id="maintabs"></div>
   <div class="cats" id="cats"></div>
   <div class="grid" id="grid"></div>
@@ -256,7 +259,6 @@ function play(c, idx){
   updateFavBtn(); renderGrid();
   if (!c.urls.length && c.yt) { showYoutube(c); }
   else { hideYoutube(); loadSource(c.urls[srcIdx]); }
-  document.querySelector(".player-wrap").scrollIntoView({behavior:"smooth", block:"start"});
 }
 
 function hasNativeHls(){ return !!video.canPlayType && !!video.canPlayType("application/vnd.apple.mpegurl"); }
