@@ -191,9 +191,10 @@ function hideYoutube(){
   video.hidden = false;
   document.getElementById("mutebtn").style.display = "";
 }
+const CATS_SHORT = {series:"مسلسلات", eg:"مصرية", all:"كل القنوات"};
 function metaParts(c){
   const out = [];
-  (c.cats || []).forEach(function(k){ var l = CATL[k] || ""; if (l && out.indexOf(l) < 0) out.push(l); });
+  (c.cats || []).forEach(function(k){ var l = CATS_SHORT[k] || CATL[k] || ""; if (l && out.indexOf(l) < 0) out.push(l); });
   if (!out.length) out.push(CATL.general || "عامة");
   if (c.country) out.push(c.country);
   if (c.quality) out.push(c.quality);
