@@ -27,7 +27,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,14,19,.92);backdrop-f
 .count{font-size:.8rem;color:var(--muted);white-space:nowrap}
 main{max-width:1200px;margin:0 auto;padding:16px}
 .player-wrap{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
-.player-area{background:var(--bg);padding:8px 0 10px}
+.sticky-player{position:sticky;top:0;z-index:60;background:var(--bg);padding:8px 0 10px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .tv-main{position:relative;aspect-ratio:1197/561}
 .tv-main .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .tv-main .screen{position:absolute;left:16%;top:9%;width:68%;height:81.5%;background:#000;overflow:hidden}
@@ -97,7 +97,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
   </div>
 </header>
 <main>
-  <div class="player-area">
+  <div class="sticky-player">
   <div class="player-wrap tv-wrap" id="tvwrap">
     <div class="tv-main">
       <img class="tv-bg" src="assets/tv-top.jpg" alt="">
