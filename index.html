@@ -30,7 +30,7 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .sticky-player{position:sticky;top:0;z-index:60;background:var(--bg);padding:8px 0 10px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .tv-wrap{aspect-ratio:1197/724}
 .tv-wrap .tv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.tv-wrap .screen{position:absolute;left:17.3%;top:8%;width:65.5%;height:60.9%;background:#000;overflow:hidden}
+.tv-wrap .screen{position:absolute;left:17.1%;top:7.8%;width:65.9%;height:61.3%;background:#000;overflow:hidden}
 .tv-wrap:fullscreen{background:#000;border:0;border-radius:0}
 .tv-wrap:fullscreen .tv-bg{display:none}
 .tv-wrap:fullscreen .screen{left:0;top:0;width:100%;height:100%}
@@ -93,7 +93,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:var(--muted);
 <main>
   <div class="sticky-player">
   <div class="player-wrap tv-wrap" id="tvwrap">
-    <img class="tv-bg" src="assets/tv-frame.png" alt="">
+    <img class="tv-bg" src="assets/tv-frame.jpg" alt="">
     <div class="screen">
       <video id="v" controls playsinline preload="auto"></video>
       <iframe id="yt" hidden referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -126,6 +126,7 @@ const CATS = [{"k": "eg", "l": "القنوات المصرية"}, {"k": "news", "
 const CATS_WORLD = [{"k": "news", "l": "إخبارية"}, {"k": "documentary", "l": "وثائقية"}, {"k": "sports", "l": "رياضية"}, {"k": "general", "l": "عامة"}, {"k": "movies", "l": "أفلام"}, {"k": "kids", "l": "أطفال"}, {"k": "music", "l": "موسيقى"}, {"k": "cooking", "l": "مطبخ"}, {"k": "religious", "l": "دينية"}, {"k": "weather", "l": "طقس"}, {"k": "all", "l": "جميع القنوات العالمية"}];
 const CATL = Object.fromEntries([...CATS, ...CATS_WORLD].map(c=>[c.k,c.l]));
 const norm = s => (s||"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[ً-ْٰ]/g,"").toLowerCase();
+const AR_NAMES = {"Al Jazeera":"الجزيرة","Al Jazeera Mubasher":"الجزيرة مباشر","Al Jazeera Documentary":"الجزيرة الوثائقية","Al Arabiya":"العربية","Al Arabiya English":"العربية انجليزي","Al Hadath":"الحدث","Al Araby TV":"العربي","Al Araby TV 2":"العربي 2","Al Ghad TV":"الغد","Elsharq TV":"الشرق","Asharq News":"الشرق للأخبار","Asharq Documentary":"الشرق الوثائقية","Al Ekhbariya":"الإخبارية","Sky News Arabia":"سكاي نيوز عربية","BBC Arabic":"بي بي سي عربي","BBC News":"بي بي سي","TRT Arabi":"تي ار تي عربي","TRT World":"تي ار تي العالمية","RT Arabic":"روسيا اليوم ار تي","France 24 Arabic":"فرانس 24 عربي","France 24":"فرانس 24","DW Arabic":"دويتشه فيله عربي","DW":"دويتشه فيله","Euronews Arabic":"يورونيوز عربي","Euronews English":"يورونيوز انجليزي","Alhurra":"الحرة","CGTN Arabic":"سي جي تي ان عربي","Reuters TV":"رويترز","Al Mayadeen":"الميادين","Al Manar":"المنار","Al Masirah":"المسيرة","CNBC Arabiya":"سي ان بي سي عربية","CBC":"سي بي سي","DMC":"دي ام سي","ON E":"اون","ON Live":"اون لايف","TeN":"تن","Sada El Balad":"صدى البلد","Al Nahar TV":"النهار","Al Nahar Drama":"النهار دراما","Extra News":"اكسترا نيوز","Al Kahera Wal Nas":"القاهرة والناس","Al Hayat TV":"الحياة","El Mehwar":"المحور","Dream TV":"دريم","Maspero Zaman":"ماسبيرو زمان","Al Ahly TV":"الاهلي","Zamalek TV":"الزمالك","MBC Masr":"ام بي سي مصر","MBC Masr 2":"ام بي سي مصر 2","MBC 1":"ام بي سي 1","MBC 1 Egypt":"ام بي سي مصر 1","MBC 4":"ام بي سي 4","MBC Drama":"ام بي سي دراما","MBC Masr Drama":"ام بي سي مصر دراما","Rotana Cinema":"روتانا سينما","Rotana Cinema Egypt":"روتانا سينما مصر","Rotana Clip":"روتانا كليب","Spacetoon":"سبيستون","Makkah TV":"مكة","Iqraa":"اقرا","National Geographic Abu Dhabi":"ناشيونال جيوغرافيك ابوظبي","2M Monde":"دوزيم","LBC":"ال بي سي","MTV Lebanon":"ام تي في لبنان","Al Jadeed":"الجديد"};
 const video = document.getElementById("v");
 const ytFrame = document.getElementById("yt");
 let ytMode = false;
@@ -185,7 +186,7 @@ function filtered(){
   if (cat === "fav") list = list.filter(c => isFav(c.id));
   else if (cat === "eg") list = list.filter(c => c.country === "EG");
   else if (cat !== "all") list = list.filter(c => c.cats.includes(cat));
-  if (q) { const nq = norm(q); list = list.filter(c => norm(c.name).includes(nq)); }
+  if (q) { const nq = norm(q); list = list.filter(c => (norm(c.name) + " " + norm(AR_NAMES[c.name] || "")).includes(nq)); }
   return list;
 }
 
@@ -321,9 +322,13 @@ function tryPlay(){
 bigplay.onclick = () => { bigplay.hidden = true; video.play(); };
 video.addEventListener("playing", () => { bigplay.hidden = true; });
 document.getElementById("fsbtn").onclick = () => {
+  if (document.fullscreenElement) { document.exitFullscreen(); return; }
   const w = document.getElementById("tvwrap");
-  if (document.fullscreenElement) document.exitFullscreen();
-  else if (w.requestFullscreen) w.requestFullscreen();
+  const fail = () => { if (!document.fullscreenElement) toast("المتصفح مش بيسمح بملء الشاشة من هنا — استخدم زر ملء الشاشة في المشغّل نفسه"); };
+  try {
+    const p = w.requestFullscreen();
+    if (p && p.catch) p.catch(() => { try { const p2 = video.requestFullscreen(); if (p2 && p2.catch) p2.catch(fail); } catch (e) { fail(); } });
+  } catch (e) { fail(); }
 };
 document.addEventListener("fullscreenchange", () => {
   document.getElementById("fsbtn").textContent = document.fullscreenElement ? "⛶ تصغير الشاشة" : "⛶ ملء الشاشة";
