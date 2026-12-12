@@ -1,0 +1,224 @@
+[
+  {
+    "previous_index": 4,
+    "entry": {
+      "id": "CBCDrama.eg",
+      "name": "CBC Drama",
+      "country": "EG",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/CBCDrama.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-cbcdrama/index.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured stream fails TLS hostname verification for fl1002.bozztv.com. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757423+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.372Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:49.524Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.068Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 5,
+    "entry": {
+      "id": "DMCDrama.eg",
+      "name": "DMC Drama",
+      "country": "EG",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/DMCDrama.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-dmcdrama/index.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured stream fails TLS hostname verification for fl1002.bozztv.com. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757447+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.368Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:49.489Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.065Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 6,
+    "entry": {
+      "id": "ONDrama.eg",
+      "name": "ON Drama",
+      "country": "EG",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/ONDrama.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-ondrama/index.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured stream fails TLS hostname verification for fl1002.bozztv.com. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757457+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.371Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:49.687Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.074Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 7,
+    "entry": {
+      "id": "ERTU1.eg",
+      "name": "ERTU 1",
+      "country": "EG",
+      "cats": [
+        "general"
+      ],
+      "logo": "assets/channel-logos/ERTU1.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-almasriya/index.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured stream fails TLS hostname verification for fl1002.bozztv.com. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757464+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:38:30.370Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:47:55.923Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:13.127Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 275,
+    "entry": {
+      "id": "PNCDrama.eg",
+      "name": "PNC Drama",
+      "country": "EG",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/PNCDrama.eg.webp",
+      "urls": [
+        "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pnc-drama/master.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured CDN hostname no longer resolves. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757484+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:45:36.374Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:57:41.231Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:05.984Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 294,
+    "entry": {
+      "id": "Sahara24.mr",
+      "name": "Sahara 24",
+      "country": "MR",
+      "cats": [
+        "news"
+      ],
+      "logo": "assets/channel-logos/Sahara24.mr.webp",
+      "urls": [
+        "https://live.saharamedias.net:3317/live/shara24live.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "The only configured manifest returns HTTP 404. No configured YouTube fallback.",
+    "archived_at": "2026-12-12T17:01:49.757495+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:45:50.862Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T16:58:00.621Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      },
+      {
+        "at": "2026-12-12T17:01:06.873Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError (HTTP 404)"
+      }
+    ]
+  }
+]
