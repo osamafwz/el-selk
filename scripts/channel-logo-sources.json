@@ -448,5 +448,155 @@
       900
     ],
     "asset": "assets/channel-logos/yt_AlghadAlArabi.png"
+  },
+  "yt_PanoramaFilm": {
+    "url": "https://i.imgur.com/QluUUST.png",
+    "src": "https://i.imgur.com/QluUUST.png",
+    "mark": "Panorama Film",
+    "size": [
+      215,
+      121
+    ],
+    "asset": "assets/channel-logos/yt_PanoramaFilm.png"
+  },
+  "TRTWorld.tr": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/TRT_World.svg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/TRT_World.svg",
+    "mark": "TRT World",
+    "size": [
+      320,
+      42
+    ],
+    "asset": "assets/channel-logos/TRTWorld.tr.png"
+  },
+  "GBNews.uk": {
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/250px-GB_News_Logo.svg.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/250px-GB_News_Logo.svg.png",
+    "mark": "GB News",
+    "size": [
+      250,
+      88
+    ],
+    "asset": "assets/channel-logos/GBNews.uk.png"
+  },
+  "DasErste.de": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Das_Erste-Logo.svg/250px-Das_Erste-Logo.svg.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Das_Erste-Logo.svg/250px-Das_Erste-Logo.svg.png",
+    "mark": "Das Erste",
+    "size": [
+      250,
+      55
+    ],
+    "asset": "assets/channel-logos/DasErste.de.png"
+  },
+  "AghapyTV.eg": {
+    "url": "https://yt3.googleusercontent.com/y9BRytei_LLz20eTSrHzu3GSpqPw7LTnho0gjw6AvbifIchzByZkhK6TCtNFMWQlh1jpOe6fSg=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/channel/UCtzTGqyb5Nrui5qTeUHPvuA",
+    "mark": "Aghapy TV",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/AghapyTV.eg.png"
+  },
+  "AlAimmaTV.iq": {
+    "url": "https://alaimma.tv/contact/og-image.png",
+    "src": "https://alaimma.tv/contact/og-image.png",
+    "mark": "Al-Aimma TV",
+    "size": [
+      1200,
+      630
+    ],
+    "asset": "assets/channel-logos/AlAimmaTV.iq.png"
+  },
+  "Althania.sy": {
+    "url": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+    "src": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+    "mark": "Althania",
+    "size": [
+      320,
+      155
+    ],
+    "asset": "assets/channel-logos/Althania.sy.png"
+  },
+  "CNBCArabiya.ae": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/CNBC_Arabia_2025.svg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/CNBC_Arabia_2025.svg",
+    "mark": "CNBC Arabiya",
+    "size": [
+      320,
+      168
+    ],
+    "asset": "assets/channel-logos/CNBCArabiya.ae.png"
+  },
+  "KarbalaDocumentary.iq": {
+    "url": "https://yt3.googleusercontent.com/acW00-I6ugtOVTorGnckA7c_w2nwQtTju7KxParl51nx9fBjKDP8nSh6KQa7QM5f9o1pX00=s900-c-k-c0x00ffffff-no-rj",
+    "src": "https://www.youtube.com/@karbaladocumentary",
+    "mark": "Karbala Documentary",
+    "size": [
+      900,
+      900
+    ],
+    "asset": "assets/channel-logos/KarbalaDocumentary.iq.png"
+  },
+  "mfm.lb": {
+    "url": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
+    "src": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
+    "mark": "mfm",
+    "size": [
+      320,
+      88
+    ],
+    "asset": "assets/channel-logos/mfm.lb.png"
+  },
+  "NourTV.ae": {
+    "url": "https://nourtv.net/images/nour-logo.png",
+    "src": "https://nourtv.net/images/nour-logo.png",
+    "mark": "Nour TV",
+    "size": [
+      512,
+      341
+    ],
+    "asset": "assets/channel-logos/NourTV.ae.png"
+  },
+  "QBC.qa": {
+    "url": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
+    "src": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
+    "mark": "QBC",
+    "size": [
+      320,
+      156
+    ],
+    "asset": "assets/channel-logos/QBC.qa.png"
+  },
+  "RadioAlbaladTV.ps": {
+    "url": "https://www.albaladfm.ps/wp-content/uploads/2023/06/Albalad-logo.png",
+    "src": "https://www.albaladfm.ps/wp-content/uploads/2023/06/Albalad-logo.png",
+    "mark": "Radio Albalad TV",
+    "size": [
+      169,
+      150
+    ],
+    "asset": "assets/channel-logos/RadioAlbaladTV.ps.png"
+  },
+  "FIFAPlus.uk": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+    "mark": "FIFAPlus.uk",
+    "size": [
+      320,
+      106
+    ],
+    "asset": "assets/channel-logos/FIFAPlus.uk.png"
+  },
+  "CBSNews247.us": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/CBS_News_247_logo.svg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/CBS_News_247_logo.svg",
+    "mark": "CBSNews247.us",
+    "size": [
+      320,
+      37
+    ],
+    "asset": "assets/channel-logos/CBSNews247.us.png"
   }
 }
