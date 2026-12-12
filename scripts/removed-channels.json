@@ -1999,5 +1999,341 @@
         "detail": "https://www.youtube.com/channel/UC57OCoLoU6zAtBdJOmwg2vA/streams"
       }
     ]
+  },
+  {
+    "previous_index": 84,
+    "entry": {
+      "id": "AlNaharDrama.eg",
+      "name": "Al Nahar Drama",
+      "country": "EG",
+      "cats": [
+        "series"
+      ],
+      "logo": "assets/channel-logos/AlNaharDrama.eg.webp",
+      "urls": [
+        "https://fl1002.bozztv.com/ga-alnahardrama/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UCVljfgnv629CtChzdI7JUFw"
+    },
+    "reason": "Playback failed repeatedly. Its only direct stream fails TLS hostname verification; its official YouTube Streams page did not list a current live broadcast.",
+    "archived_at": "2026-12-12T17:18:29.089209+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:02.368Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:51:54.328Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:35.739Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:14:23.310Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:17:38.039Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:18:19.328803+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UCVljfgnv629CtChzdI7JUFw/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 99,
+    "entry": {
+      "id": "AlAimmaTV.iq",
+      "name": "Al-Aimma TV",
+      "country": "IQ",
+      "cats": [
+        "religious"
+      ],
+      "logo": "assets/channel-logos/AlAimmaTV.iq.webp",
+      "urls": [
+        "https://alaimma.tv/live/index.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089243+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:41:10.365Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:52:09.262Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:04:51.892Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:14:26.114Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:17:44.866Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 168,
+    "entry": {
+      "id": "ImamHusseinTV3.iq",
+      "name": "Imam Hussein TV 3",
+      "country": "IQ",
+      "cats": [
+        "religious"
+      ],
+      "logo": "assets/channel-logos/ImamHusseinTV3.iq.webp",
+      "urls": [
+        "https://live.imamhossaintv.com/live/ih3.m3u8"
+      ],
+      "quality": "1080p",
+      "yt": "",
+      "region": "ar",
+      "ytc": "UC1EEMoMgwhJE2_oGwK1kcsw"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089260+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:42:58.215Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:54:06.372Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:00:59.557Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:15:30.940Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:18:19.329177+00:00",
+        "result": "official_streams_no_live_broadcast",
+        "detail": "https://www.youtube.com/channel/UC1EEMoMgwhJE2_oGwK1kcsw/streams"
+      }
+    ]
+  },
+  {
+    "previous_index": 185,
+    "entry": {
+      "id": "KartoonChannel.us",
+      "name": "Kartoon Channel!",
+      "country": "US",
+      "cats": [
+        "kids"
+      ],
+      "logo": "assets/channel-logos/KartoonChannel.us.webp",
+      "urls": [
+        "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089272+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:43:37.080Z",
+        "result": "timeout",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:56:12.756Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:06:09.892Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:15:31.358Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:17:48.818Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 286,
+    "entry": {
+      "id": "TahaTV.lb",
+      "name": "Taha TV",
+      "country": "LB",
+      "cats": [
+        "kids"
+      ],
+      "logo": "assets/channel-logos/TahaTV.lb.webp",
+      "urls": [
+        "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8"
+      ],
+      "quality": "576p",
+      "yt": "",
+      "region": "ar"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089288+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:46:01.308Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:58:41.252Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:13.210Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:16:32.714Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:17:56.038Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 290,
+    "entry": {
+      "id": "Tastemade.us",
+      "name": "Tastemade",
+      "country": "US",
+      "cats": [
+        "cooking"
+      ],
+      "logo": "assets/channel-logos/Tastemade.us.webp",
+      "urls": [
+        "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089329+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:46:05.003Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:58:40.042Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:12.428Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:16:36.091Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:17:57.722Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
+  },
+  {
+    "previous_index": 294,
+    "entry": {
+      "id": "TraceUrban.fr",
+      "name": "Trace Urban",
+      "country": "FR",
+      "cats": [
+        "music"
+      ],
+      "logo": "assets/channel-logos/TraceUrban.fr.webp",
+      "urls": [
+        "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8"
+      ],
+      "quality": "",
+      "yt": "",
+      "region": "world"
+    },
+    "reason": "Playback failed repeatedly on the deployed site. Independently, the current stream server does not return a valid Access-Control-Allow-Origin for the site, so the browser player cannot use this feed.",
+    "archived_at": "2026-12-12T17:18:29.089339+00:00",
+    "attempts": [
+      {
+        "at": "2026-12-12T16:46:08.239Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T16:58:41.242Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:01:14.116Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:16:43.307Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      },
+      {
+        "at": "2026-12-12T17:18:03.670Z",
+        "result": "all_sources_failed",
+        "detail": "HLS networkError: manifestLoadError"
+      }
+    ]
   }
 ]
