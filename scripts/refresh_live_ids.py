@@ -43,6 +43,23 @@ def live_video_id(channel_id):
     return m.group(1) if m else ""
 
 
+def is_live(video_id):
+    """True only when the video is broadcasting right now.
+
+    A channel page (/live) can return an old, long-finished video when the
+    channel is not live, so a video id is never trusted on its own: the watch
+    page must say isLiveNow. Returns None on a network error (keep what we had).
+    """
+    try:
+        html = fetch("https://www.youtube.com/watch?v=%s" % video_id)
+    except Exception as exc:
+        print("  ! live check %s: %s" % (video_id, exc), file=sys.stderr)
+        return None
+    if '"isLiveNow":true' in html:
+        return True
+    return False
+
+
 def embeddable(video_id):
     """oEmbed returns 200 only when the video exists and allows embedding."""
     try:
@@ -75,11 +92,18 @@ def main():
             vid = live_video_id(ytc)
             if vid is None:          # network error, leave untouched
                 continue
-            if vid and not embeddable(vid):
-                vid = ""
+            if vid:
+                live = is_live(vid)
+                if live is None:     # network error on the check, leave untouched
+                    continue
+                if not live or not embeddable(vid):
+                    vid = ""
         elif VIDEO_ONLY_RE.match(yt):
-            # no channel id to re-resolve: drop the id once it stops embedding
-            vid = yt if embeddable(yt) else ""
+            # no channel id to re-resolve: keep the id only while it is live and embeddable
+            live = is_live(yt)
+            if live is None:
+                continue
+            vid = yt if (live and embeddable(yt)) else ""
         else:
             continue
 
@@ -89,7 +113,7 @@ def main():
             print("%-32s %s" % (ch["name"], vid or "(not live)"))
 
     if changed:
-        new = html[:m.start()] + "const CHANNELS = " + json.dumps(channels, ensure_ascii=False) + ";" + html[m.end():]
+        new = html[:m.start()] + "const CHANNELS = " + json.dumps(channels, ensure_ascii=False, separators=(",", ":")) + ";" + html[m.end():]
         open(INDEX, "w", encoding="utf-8").write(new)
     print("updated %d channel(s)" % changed)
 
