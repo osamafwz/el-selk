@@ -44,11 +44,13 @@ def live_video_id(channel_id):
 
 
 def is_live(video_id):
-    """True only when the video is broadcasting right now.
+    """True/False when we can tell, None when YouTube will not say.
 
     A channel page (/live) can return an old, long-finished video when the
     channel is not live, so a video id is never trusted on its own: the watch
-    page must say isLiveNow. Returns None on a network error (keep what we had).
+    page must show the live flag. YouTube answers datacenter IPs with a
+    LOGIN_REQUIRED page that carries no flags at all, so that case returns None
+    (keep whatever id we already had) instead of wiping a working channel.
     """
     try:
         html = fetch("https://www.youtube.com/watch?v=%s" % video_id)
@@ -57,6 +59,10 @@ def is_live(video_id):
         return None
     if '"isLiveNow":true' in html:
         return True
+    if '"LIVE_STREAM_OFFLINE"' in html:
+        return False
+    if 'LOGIN_REQUIRED' in html or '"playabilityStatus"' not in html:
+        return None          # bot check / unusable page — don't judge
     return False
 
 
