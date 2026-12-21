@@ -4535,5 +4535,25 @@
     "detail": "direct stream 0x0; youtube channel not live"
    }
   ]
+ },
+ {
+  "previous_index": 21,
+  "entry": {
+   "id": "KTVSport.kw",
+   "name": "KTV Sport",
+   "country": "KW",
+   "cats": [
+    "sports"
+   ],
+   "logo": "assets/channel-logos/KTVSport.kw.webp",
+   "urls": [
+    "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
+   ],
+   "quality": "1080p",
+   "yt": "",
+   "region": "ar"
+  },
+  "reason": "The only configured stream (kwtspta.cdn.mangomolo.com) stopped working at 2026-12-21 13:20 and returned 403 \"Missing stime\" (signed URL required) for 11 hours. No SD feed, no other source, and the official YouTube channel (@kuwaitsporttv8825 / UCzA97BC44p3tk6J61ha_CnA) was not live. Removed on the owner's instruction.",
+  "archived_at": "2026-12-22T00:26:00+02:00"
  }
 ]
