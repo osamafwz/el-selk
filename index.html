@@ -7,6 +7,11 @@
 <meta name="description" content="السلك — شاهد القنوات العربية والعالمية بث مباشر: أخبار، رياضة، أفلام، موسيقى، أطفال، وقنوات دينية.">
 <meta name="theme-color" content="#2e3b2d">
 <link rel="icon" href="assets/logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="السلك">
 <meta name="referrer" content="no-referrer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
@@ -24,6 +29,7 @@ header{background:rgba(46,59,45,.92);backdrop-filter:blur(8px);border-bottom:1px
 .logo h1{font-size:1.5rem;font-weight:900;line-height:1}
 .logo h1 span{color:var(--acc)}
 .logo small{display:block;font-size:.72rem;color:var(--muted);font-weight:400;margin-top:2px}
+.install-btn{background:var(--acc);border:1px solid var(--acc);color:#fff;border-radius:999px;padding:10px 18px;font-family:inherit;font-weight:900;cursor:pointer;white-space:nowrap}.install-btn[hidden]{display:none}
 .search{margin-inline-start:auto;display:flex;gap:8px;align-items:center;flex:1;max-width:420px;min-width:200px}
 .search input{flex:1;background:#f3ecda;border:1px solid var(--line);border-radius:999px;color:#2e3b2d;padding:10px 16px;font-family:inherit;font-size:.95rem;outline:none}
 .search input::placeholder{color:#7f886b}
@@ -120,6 +126,7 @@ footer{max-width:1200px;margin:0 auto;padding:26px 16px 40px;color:#2e3b2d;font-
       <img class="logo-img" src="assets/logo.png" alt="السلك">
       <h1>السلك<small>تليفزيون أونلاين — بث مباشر لكل القنوات</small></h1>
     </div>
+    <button class="install-btn" id="installbtn" type="button" hidden>حمّل التطبيق</button>
     <div class="search">
       <input id="q" type="search" placeholder="ابحث عن قناة… (مثال: الجزيرة)" autocomplete="off">
       <span class="count" id="count"></span>
@@ -533,6 +540,15 @@ powerBtn.onclick = () => poweredOff ? powerOn() : powerOff();
 renderMainTabs(); renderCats(); renderGrid(); updateMuteBtn();
 const first = CHANNELS.find(c => c.id === last) || CHANNELS.find(c => c.name === "Al Jazeera") || CHANNELS[0];
 if (first) play(first);
+</script>
+<script>
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
+(function(){let deferred=null;const btn=document.getElementById('installbtn');const standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone;
+if(!standalone)btn.hidden=false;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;btn.hidden=false;});
+window.addEventListener('appinstalled',()=>{btn.hidden=true;deferred=null;});
+btn.addEventListener('click',async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;return;}
+alert('للتثبيت: افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».');});})();
 </script>
 </body>
 </html>
